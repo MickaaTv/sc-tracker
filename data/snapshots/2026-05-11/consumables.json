@@ -1,0 +1,1199 @@
+[
+  {
+    "name": "MEDICALMELEECONFIG",
+    "class_name": "medicalmeleeconfig",
+    "filename": "entities/scitem/consumables/medicalmeleeconfig.xml",
+    "type": "Medicalmeleeconfig.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "ORBGN_None_Consumable_Keycard",
+    "class_name": "orbgn_none_consumable_keycard",
+    "filename": "entities/scitem/consumables/orbgn_none_consumable_keycard.xml",
+    "type": "Orbgn_none_consumable_keycard.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Hackingchip_Level_1_Access",
+    "class_name": "fps_consumable_hackingchip_level_1_access",
+    "filename": "entities/scitem/consumables/fps_consumable_hackingchip_level_1_access.xml",
+    "type": "Fps_consumable_hackingchip_level_1_access.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "RCLMR_Consumable_Hackingchip_01",
+    "class_name": "rclmr_consumable_hackingchip_01",
+    "filename": "entities/scitem/consumables/rclmr_consumable_hackingchip_01.xml",
+    "type": "Rclmr_consumable_hackingchip_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Tsg_Cargodeck",
+    "class_name": "fps_consumable_keycard_tsg_cargodeck",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_tsg_cargodeck.xml",
+    "type": "Fps_consumable_keycard_tsg_cargodeck.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Kaboos_Accessitem",
+    "class_name": "fps_consumable_keycard_kaboos_accessitem",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_kaboos_accessitem.xml",
+    "type": "Fps_consumable_keycard_kaboos_accessitem.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Yormandi",
+    "class_name": "fps_consumable_keycard_yormandi",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_yormandi.xml",
+    "type": "Fps_consumable_keycard_yormandi.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "ORBGN_None_Consumable_Keycard_Maintenance",
+    "class_name": "orbgn_none_consumable_keycard_maintenance",
+    "filename": "entities/scitem/consumables/orbgn_none_consumable_keycard_maintenance.xml",
+    "type": "Orbgn_none_consumable_keycard_maintenance.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "ORBGN_None_Consumable_Keycard_Orbitalsecurity",
+    "class_name": "orbgn_none_consumable_keycard_orbitalsecurity",
+    "filename": "entities/scitem/consumables/orbgn_none_consumable_keycard_orbitalsecurity.xml",
+    "type": "Orbgn_none_consumable_keycard_orbitalsecurity.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "ORBGN_None_Consumable_Keycard_Orbitalaccess",
+    "class_name": "orbgn_none_consumable_keycard_orbitalaccess",
+    "filename": "entities/scitem/consumables/orbgn_none_consumable_keycard_orbitalaccess.xml",
+    "type": "Orbgn_none_consumable_keycard_orbitalaccess.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "ORBGN_None_Consumable_Keycard_Security",
+    "class_name": "orbgn_none_consumable_keycard_security",
+    "filename": "entities/scitem/consumables/orbgn_none_consumable_keycard_security.xml",
+    "type": "Orbgn_none_consumable_keycard_security.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Hackingchip_Level_2_Access",
+    "class_name": "fps_consumable_hackingchip_level_2_access",
+    "filename": "entities/scitem/consumables/fps_consumable_hackingchip_level_2_access.xml",
+    "type": "Fps_consumable_hackingchip_level_2_access.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Hackingchip_Gold_Access",
+    "class_name": "fps_consumable_hackingchip_gold_access",
+    "filename": "entities/scitem/consumables/fps_consumable_hackingchip_gold_access.xml",
+    "type": "Fps_consumable_hackingchip_gold_access.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Radiation_02",
+    "class_name": "crlf_consumable_radiation_02",
+    "filename": "entities/scitem/consumables/crlf_consumable_radiation_02.xml",
+    "type": "Crlf_consumable_radiation_02.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Painkiller_01",
+    "class_name": "crlf_consumable_painkiller_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_painkiller_01.xml",
+    "type": "Crlf_consumable_painkiller_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Steroid_01",
+    "class_name": "crlf_consumable_steroid_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_steroid_01.xml",
+    "type": "Crlf_consumable_steroid_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Steroid_02",
+    "class_name": "crlf_consumable_steroid_02",
+    "filename": "entities/scitem/consumables/crlf_consumable_steroid_02.xml",
+    "type": "Crlf_consumable_steroid_02.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "RRS_Consumable_Sedative_01",
+    "class_name": "rrs_consumable_sedative_01",
+    "filename": "entities/scitem/consumables/rrs_consumable_sedative_01.xml",
+    "type": "Rrs_consumable_sedative_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Overdoserevival_01",
+    "class_name": "crlf_consumable_overdoserevival_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_overdoserevival_01.xml",
+    "type": "Crlf_consumable_overdoserevival_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Adrenaline_02",
+    "class_name": "crlf_consumable_adrenaline_02",
+    "filename": "entities/scitem/consumables/crlf_consumable_adrenaline_02.xml",
+    "type": "Crlf_consumable_adrenaline_02.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Oxygen_01",
+    "class_name": "crlf_consumable_oxygen_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_oxygen_01.xml",
+    "type": "Crlf_consumable_oxygen_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Radiationblocker_01",
+    "class_name": "crlf_consumable_radiationblocker_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_radiationblocker_01.xml",
+    "type": "Crlf_consumable_radiationblocker_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Tpn_01",
+    "class_name": "crlf_consumable_tpn_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_tpn_01.xml",
+    "type": "Crlf_consumable_tpn_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Gopill_01",
+    "class_name": "crlf_consumable_gopill_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_gopill_01.xml",
+    "type": "Crlf_consumable_gopill_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Gopill_02",
+    "class_name": "crlf_consumable_gopill_02",
+    "filename": "entities/scitem/consumables/crlf_consumable_gopill_02.xml",
+    "type": "Crlf_consumable_gopill_02.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Consumable_Slam_01",
+    "class_name": "none_consumable_slam_01",
+    "filename": "entities/scitem/consumables/none_consumable_slam_01.xml",
+    "type": "None_consumable_slam_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Healing_01",
+    "class_name": "crlf_consumable_healing_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_healing_01.xml",
+    "type": "Crlf_consumable_healing_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Ea_Medicateall_01",
+    "class_name": "crlf_consumable_ea_medicateall_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_ea_medicateall_01.xml",
+    "type": "Crlf_consumable_ea_medicateall_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Radiation_01",
+    "class_name": "crlf_consumable_radiation_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_radiation_01.xml",
+    "type": "Crlf_consumable_radiation_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Consumable_Adrenaline_01",
+    "class_name": "crlf_consumable_adrenaline_01",
+    "filename": "entities/scitem/consumables/crlf_consumable_adrenaline_01.xml",
+    "type": "Crlf_consumable_adrenaline_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Kaboos_Decryptionkeycard1",
+    "class_name": "fps_consumable_keycard_kaboos_decryptionkeycard1",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_kaboos_decryptionkeycard1.xml",
+    "type": "Fps_consumable_keycard_kaboos_decryptionkeycard1.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Dcd_Access",
+    "class_name": "fps_consumable_keycard_dcd_access",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_dcd_access.xml",
+    "type": "Fps_consumable_keycard_dcd_access.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Stormbreaker_Doctorcredentials",
+    "class_name": "fps_consumable_keycard_stormbreaker_doctorcredentials",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_stormbreaker_doctorcredentials.xml",
+    "type": "Fps_consumable_keycard_stormbreaker_doctorcredentials.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Stormbreaker_Medicalaccess",
+    "class_name": "fps_consumable_keycard_stormbreaker_medicalaccess",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_stormbreaker_medicalaccess.xml",
+    "type": "Fps_consumable_keycard_stormbreaker_medicalaccess.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Stormbreaker_Maintenanceaccess",
+    "class_name": "fps_consumable_keycard_stormbreaker_maintenanceaccess",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_stormbreaker_maintenanceaccess.xml",
+    "type": "Fps_consumable_keycard_stormbreaker_maintenanceaccess.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Stormbreaker_Technicalaccess",
+    "class_name": "fps_consumable_keycard_stormbreaker_technicalaccess",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_stormbreaker_technicalaccess.xml",
+    "type": "Fps_consumable_keycard_stormbreaker_technicalaccess.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Olp_Access",
+    "class_name": "fps_consumable_keycard_olp_access",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_olp_access.xml",
+    "type": "Fps_consumable_keycard_olp_access.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Paf_Security",
+    "class_name": "fps_consumable_keycard_paf_security",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_paf_security.xml",
+    "type": "Fps_consumable_keycard_paf_security.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Olp_Security",
+    "class_name": "fps_consumable_keycard_olp_security",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_olp_security.xml",
+    "type": "Fps_consumable_keycard_olp_security.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Paf_Maintenance",
+    "class_name": "fps_consumable_keycard_paf_maintenance",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_paf_maintenance.xml",
+    "type": "Fps_consumable_keycard_paf_maintenance.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Olp_Paf_Bunkercard",
+    "class_name": "fps_consumable_keycard_olp_paf_bunkercard",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_olp_paf_bunkercard.xml",
+    "type": "Fps_consumable_keycard_olp_paf_bunkercard.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Keycard_Rockcrack_Securestorage",
+    "class_name": "fps_consumable_keycard_rockcrack_securestorage",
+    "filename": "entities/scitem/consumables/fps_consumable_keycard_rockcrack_securestorage.xml",
+    "type": "Fps_consumable_keycard_rockcrack_securestorage.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Hackingchip_Gold_Access_02",
+    "class_name": "fps_consumable_hackingchip_gold_access_02",
+    "filename": "entities/scitem/consumables/fps_consumable_hackingchip_gold_access_02.xml",
+    "type": "Fps_consumable_hackingchip_gold_access_02.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Hackingchip_Gold_Access_03",
+    "class_name": "fps_consumable_hackingchip_gold_access_03",
+    "filename": "entities/scitem/consumables/fps_consumable_hackingchip_gold_access_03.xml",
+    "type": "Fps_consumable_hackingchip_gold_access_03.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Hackingchip_Gold_Access_01",
+    "class_name": "fps_consumable_hackingchip_gold_access_01",
+    "filename": "entities/scitem/consumables/fps_consumable_hackingchip_gold_access_01.xml",
+    "type": "Fps_consumable_hackingchip_gold_access_01.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Consumable_Slam_02",
+    "class_name": "none_consumable_slam_02",
+    "filename": "entities/scitem/consumables/none_consumable_slam_02.xml",
+    "type": "None_consumable_slam_02.xml",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Harddrive_Delving_Asd_Black",
+    "class_name": "fps_consumable_harddrive_delving_asd_black",
+    "filename": "entities/scitem/consumables/delving/fps_consumable_harddrive_delving_asd_black.xml",
+    "type": "Delving",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Harddrive_Delving_Hardened_Asd_Yellow",
+    "class_name": "fps_consumable_harddrive_delving_hardened_asd_yellow",
+    "filename": "entities/scitem/consumables/delving/fps_consumable_harddrive_delving_hardened_asd_yellow.xml",
+    "type": "Delving",
+    "source": "dcb"
+  },
+  {
+    "name": "FPS_Consumable_Harddrive_Delving_Hardened_Asd_Red",
+    "class_name": "fps_consumable_harddrive_delving_hardened_asd_red",
+    "filename": "entities/scitem/consumables/delving/fps_consumable_harddrive_delving_hardened_asd_red.xml",
+    "type": "Delving",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Readymeal_01_Meatball_A",
+    "class_name": "commodities_food_sachet_readymeal_01_meatball_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_readymeal_01_meatball_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Uee_01_Chili_A",
+    "class_name": "commodities_food_tin_uee_01_chili_a",
+    "filename": "entities/commodities/food/commodities_food_tin_uee_01_chili_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Bbk_01_Agrodolce_A",
+    "class_name": "commodities_food_box_bbk_01_agrodolce_a",
+    "filename": "entities/commodities/food/commodities_food_box_bbk_01_agrodolce_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Bogo_01_Langoustine_A",
+    "class_name": "commodities_food_tin_bogo_01_langoustine_a",
+    "filename": "entities/commodities/food/commodities_food_tin_bogo_01_langoustine_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Bogo_01_A",
+    "class_name": "commodities_food_tin_bogo_01_a",
+    "filename": "entities/commodities/food/commodities_food_tin_bogo_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Busters_01_A",
+    "class_name": "commodities_food_bar_busters_01_a",
+    "filename": "entities/commodities/food/commodities_food_bar_busters_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Com_01_A",
+    "class_name": "commodities_food_bar_com_01_a",
+    "filename": "entities/commodities/food/commodities_food_bar_com_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Gg_01_A",
+    "class_name": "commodities_drink_bottle_gg_01_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_gg_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Cruz_01_Lux_A",
+    "class_name": "commodities_drink_bottle_cruz_01_lux_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_cruz_01_lux_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "GASPINGWEEVILEGGS",
+    "class_name": "gaspingweevileggs",
+    "filename": "entities/commodities/food/gaspingweevileggs.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Omni_01_A",
+    "class_name": "commodities_food_tin_omni_01_a",
+    "filename": "entities/commodities/food/commodities_food_tin_omni_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Onemeal_01_Salmon_A",
+    "class_name": "commodities_food_bar_onemeal_01_salmon_a",
+    "filename": "entities/commodities/food/commodities_food_bar_onemeal_01_salmon_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Bbk_01_Fhaal_A",
+    "class_name": "commodities_food_box_bbk_01_fhaal_a",
+    "filename": "entities/commodities/food/commodities_food_box_bbk_01_fhaal_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Smoothie_01_Citrus_A",
+    "class_name": "commodities_drink_bottle_smoothie_01_citrus_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_smoothie_01_citrus_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Synergy_01_Plus_A",
+    "class_name": "commodities_drink_bottle_synergy_01_plus_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_synergy_01_plus_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Bbk_01_Imperial_A",
+    "class_name": "commodities_food_box_bbk_01_imperial_a",
+    "filename": "entities/commodities/food/commodities_food_box_bbk_01_imperial_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Smoothie_01_Fv_A",
+    "class_name": "commodities_drink_bottle_smoothie_01_fv_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_smoothie_01_fv_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Uee_01_Paneer_A",
+    "class_name": "commodities_food_tin_uee_01_paneer_a",
+    "filename": "entities/commodities/food/commodities_food_tin_uee_01_paneer_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Readymeal_01_A",
+    "class_name": "commodities_food_sachet_readymeal_01_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_readymeal_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Onemeal_01_Tofu_A",
+    "class_name": "commodities_food_bar_onemeal_01_tofu_a",
+    "filename": "entities/commodities/food/commodities_food_bar_onemeal_01_tofu_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Readymeal_01_Noodles_A",
+    "class_name": "commodities_food_sachet_readymeal_01_noodles_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_readymeal_01_noodles_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Omni_01_Tunaveg_A",
+    "class_name": "commodities_food_sachet_omni_01_tunaveg_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_omni_01_tunaveg_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Smoothie_01_A",
+    "class_name": "commodities_drink_bottle_smoothie_01_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_smoothie_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Synergy_01_Sport_A",
+    "class_name": "commodities_drink_bottle_synergy_01_sport_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_synergy_01_sport_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Hoffdor_01_A",
+    "class_name": "commodities_drink_bottle_hoffdor_01_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_hoffdor_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Guc_01_Decaf_A",
+    "class_name": "commodities_drink_can_guc_01_decaf_a",
+    "filename": "entities/commodities/food/commodities_drink_can_guc_01_decaf_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Mre_01_Vegetable_A",
+    "class_name": "commodities_food_tin_mre_01_vegetable_a",
+    "filename": "entities/commodities/food/commodities_food_tin_mre_01_vegetable_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Mre_01_A",
+    "class_name": "commodities_food_sachet_mre_01_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_mre_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Gg_01_Detox_A",
+    "class_name": "commodities_drink_bottle_gg_01_detox_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_gg_01_detox_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Beer_01_Smoltz_A",
+    "class_name": "commodities_drink_bottle_beer_01_smoltz_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_beer_01_smoltz_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Bbk_01_Ginger_A",
+    "class_name": "commodities_food_box_bbk_01_ginger_a",
+    "filename": "entities/commodities/food/commodities_food_box_bbk_01_ginger_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Synergy_01_A",
+    "class_name": "commodities_drink_bottle_synergy_01_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_synergy_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Cruz_01_Pulse_A",
+    "class_name": "commodities_drink_bottle_cruz_01_pulse_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_cruz_01_pulse_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Vestal_01_A",
+    "class_name": "commodities_drink_bottle_vestal_01_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_vestal_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Gg_01_Renew_A",
+    "class_name": "commodities_drink_bottle_gg_01_renew_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_gg_01_renew_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Pizza_Slice_01_Pepperoni_A",
+    "class_name": "commodities_food_pizza_slice_01_pepperoni_a",
+    "filename": "entities/commodities/food/commodities_food_pizza_slice_01_pepperoni_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Bm_01_Mild_A",
+    "class_name": "commodities_drink_can_bm_01_mild_a",
+    "filename": "entities/commodities/food/commodities_drink_can_bm_01_mild_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Smoothie_01_Green_A",
+    "class_name": "commodities_drink_bottle_smoothie_01_green_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_smoothie_01_green_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Glass_Tumbler_01_A",
+    "class_name": "commodities_drink_glass_tumbler_01_a",
+    "filename": "entities/commodities/food/commodities_drink_glass_tumbler_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Fizzz_01_Peach_A",
+    "class_name": "commodities_drink_can_fizzz_01_peach_a",
+    "filename": "entities/commodities/food/commodities_drink_can_fizzz_01_peach_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Com_01_Lunes_A",
+    "class_name": "commodities_food_bar_com_01_lunes_a",
+    "filename": "entities/commodities/food/commodities_food_bar_com_01_lunes_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Cruz_01_A",
+    "class_name": "commodities_drink_bottle_cruz_01_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_cruz_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Flood_01_A",
+    "class_name": "commodities_drink_can_flood_01_a",
+    "filename": "entities/commodities/food/commodities_drink_can_flood_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Noodle_02_A",
+    "class_name": "commodities_food_box_noodle_02_a",
+    "filename": "entities/commodities/food/commodities_food_box_noodle_02_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Fizzz_01_A",
+    "class_name": "commodities_drink_can_fizzz_01_a",
+    "filename": "entities/commodities/food/commodities_drink_can_fizzz_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Mre_01_A",
+    "class_name": "commodities_food_tin_mre_01_a",
+    "filename": "entities/commodities/food/commodities_food_tin_mre_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Noodle_02_Curry_A",
+    "class_name": "commodities_food_box_noodle_02_curry_a",
+    "filename": "entities/commodities/food/commodities_food_box_noodle_02_curry_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Readymeal_01_Vegetarian_A",
+    "class_name": "commodities_food_sachet_readymeal_01_vegetarian_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_readymeal_01_vegetarian_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Readymeal_01_Burrito_A",
+    "class_name": "commodities_food_sachet_readymeal_01_burrito_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_readymeal_01_burrito_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Bbk_01_Katsu_A",
+    "class_name": "commodities_food_box_bbk_01_katsu_a",
+    "filename": "entities/commodities/food/commodities_food_box_bbk_01_katsu_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Uee_01_Formula_A",
+    "class_name": "commodities_food_sachet_uee_01_formula_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_uee_01_formula_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Uee_01_A",
+    "class_name": "commodities_food_sachet_uee_01_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_uee_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Onemeal_01_A",
+    "class_name": "commodities_food_bar_onemeal_01_a",
+    "filename": "entities/commodities/food/commodities_food_bar_onemeal_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Smoltz_01_Light_A",
+    "class_name": "commodities_drink_bottle_smoltz_01_light_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_smoltz_01_light_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Lula_01_A",
+    "class_name": "commodities_drink_bottle_lula_01_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_lula_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Bogo_01_Crawdads_A",
+    "class_name": "commodities_food_tin_bogo_01_crawdads_a",
+    "filename": "entities/commodities/food/commodities_food_tin_bogo_01_crawdads_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Snaggle_01_A",
+    "class_name": "commodities_food_bar_snaggle_01_a",
+    "filename": "entities/commodities/food/commodities_food_bar_snaggle_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Mre_01_Noodle_A",
+    "class_name": "commodities_food_tin_mre_01_noodle_a",
+    "filename": "entities/commodities/food/commodities_food_tin_mre_01_noodle_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Omni_01_Stirfry_A",
+    "class_name": "commodities_food_tin_omni_01_stirfry_a",
+    "filename": "entities/commodities/food/commodities_food_tin_omni_01_stirfry_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "HUMANFOODBARS",
+    "class_name": "humanfoodbars",
+    "filename": "entities/commodities/food/humanfoodbars.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Noodle_01_Ramian_A",
+    "class_name": "commodities_food_box_noodle_01_ramian_a",
+    "filename": "entities/commodities/food/commodities_food_box_noodle_01_ramian_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Llb_01_A",
+    "class_name": "commodities_drink_bottle_llb_01_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_llb_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Snaggle_01_Pepper_A",
+    "class_name": "commodities_food_bar_snaggle_01_pepper_a",
+    "filename": "entities/commodities/food/commodities_food_bar_snaggle_01_pepper_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Cruz_01_Dark_A",
+    "class_name": "commodities_drink_bottle_cruz_01_dark_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_cruz_01_dark_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Bm_01_A",
+    "class_name": "commodities_drink_can_bm_01_a",
+    "filename": "entities/commodities/food/commodities_drink_can_bm_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Llb_01_Pike_A",
+    "class_name": "commodities_drink_bottle_llb_01_pike_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_llb_01_pike_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Fizzz_01_Muscat_A",
+    "class_name": "commodities_drink_can_fizzz_01_muscat_a",
+    "filename": "entities/commodities/food/commodities_drink_can_fizzz_01_muscat_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Omni_01_Vegan_A",
+    "class_name": "commodities_food_tin_omni_01_vegan_a",
+    "filename": "entities/commodities/food/commodities_food_tin_omni_01_vegan_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Pips_01_T17_A",
+    "class_name": "commodities_drink_can_pips_01_t17_a",
+    "filename": "entities/commodities/food/commodities_drink_can_pips_01_t17_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Snaggle_01_Smoke_A",
+    "class_name": "commodities_food_bar_snaggle_01_smoke_a",
+    "filename": "entities/commodities/food/commodities_food_bar_snaggle_01_smoke_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Snaggle_01_Tikoro_A",
+    "class_name": "commodities_food_bar_snaggle_01_tikoro_a",
+    "filename": "entities/commodities/food/commodities_food_bar_snaggle_01_tikoro_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "PROCESSEDFOOD",
+    "class_name": "processedfood",
+    "filename": "entities/commodities/food/processedfood.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Water_01_A",
+    "class_name": "commodities_drink_bottle_water_01_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_water_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Uee_01_Lamb_A",
+    "class_name": "commodities_food_sachet_uee_01_lamb_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_uee_01_lamb_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Snaggle_01_Newaustin_A",
+    "class_name": "commodities_food_bar_snaggle_01_newaustin_a",
+    "filename": "entities/commodities/food/commodities_food_bar_snaggle_01_newaustin_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Guc_01_Black_A",
+    "class_name": "commodities_drink_can_guc_01_black_a",
+    "filename": "entities/commodities/food/commodities_drink_can_guc_01_black_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Pips_01_Q66_A",
+    "class_name": "commodities_drink_can_pips_01_q66_a",
+    "filename": "entities/commodities/food/commodities_drink_can_pips_01_q66_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Fizzz_01_Berry_A",
+    "class_name": "commodities_drink_can_fizzz_01_berry_a",
+    "filename": "entities/commodities/food/commodities_drink_can_fizzz_01_berry_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Mre_01_Chicken_A",
+    "class_name": "commodities_food_sachet_mre_01_chicken_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_mre_01_chicken_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Gg_01_Garden_A",
+    "class_name": "commodities_drink_bottle_gg_01_garden_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_gg_01_garden_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Bbk_01_Curry_A",
+    "class_name": "commodities_food_box_bbk_01_curry_a",
+    "filename": "entities/commodities/food/commodities_food_box_bbk_01_curry_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Milk_01_Chocolate_A",
+    "class_name": "commodities_drink_bottle_milk_01_chocolate_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_milk_01_chocolate_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Com_01_Vanilla_A",
+    "class_name": "commodities_food_bar_com_01_vanilla_a",
+    "filename": "entities/commodities/food/commodities_food_bar_com_01_vanilla_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Onemeal_01_Steak_A",
+    "class_name": "commodities_food_bar_onemeal_01_steak_a",
+    "filename": "entities/commodities/food/commodities_food_bar_onemeal_01_steak_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Noodle_01_A",
+    "class_name": "commodities_food_box_noodle_01_a",
+    "filename": "entities/commodities/food/commodities_food_box_noodle_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Readymeal_01_Beef_A",
+    "class_name": "commodities_food_sachet_readymeal_01_beef_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_readymeal_01_beef_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Bm_01_Rich_A",
+    "class_name": "commodities_drink_can_bm_01_rich_a",
+    "filename": "entities/commodities/food/commodities_drink_can_bm_01_rich_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Bogo_01_Hotsweet_A",
+    "class_name": "commodities_food_tin_bogo_01_hotsweet_a",
+    "filename": "entities/commodities/food/commodities_food_tin_bogo_01_hotsweet_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Karoby_01_A",
+    "class_name": "commodities_food_bar_karoby_01_a",
+    "filename": "entities/commodities/food/commodities_food_bar_karoby_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Pips_01_A",
+    "class_name": "commodities_drink_can_pips_01_a",
+    "filename": "entities/commodities/food/commodities_drink_can_pips_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Guc_01_A",
+    "class_name": "commodities_drink_can_guc_01_a",
+    "filename": "entities/commodities/food/commodities_drink_can_guc_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Mre_01_Fish_A",
+    "class_name": "commodities_food_tin_mre_01_fish_a",
+    "filename": "entities/commodities/food/commodities_food_tin_mre_01_fish_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Mre_01_Chicken_A",
+    "class_name": "commodities_food_tin_mre_01_chicken_a",
+    "filename": "entities/commodities/food/commodities_food_tin_mre_01_chicken_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Fizzz_01_Soursop_A",
+    "class_name": "commodities_drink_can_fizzz_01_soursop_a",
+    "filename": "entities/commodities/food/commodities_drink_can_fizzz_01_soursop_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Omni_01_Chicken_A",
+    "class_name": "commodities_food_tin_omni_01_chicken_a",
+    "filename": "entities/commodities/food/commodities_food_tin_omni_01_chicken_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Fruit_Apple_01_A",
+    "class_name": "commodities_food_fruit_apple_01_a",
+    "filename": "entities/commodities/food/commodities_food_fruit_apple_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Llb_01_Gen_A",
+    "class_name": "commodities_drink_bottle_llb_01_gen_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_llb_01_gen_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Tin_Uee_01_A",
+    "class_name": "commodities_food_tin_uee_01_a",
+    "filename": "entities/commodities/food/commodities_food_tin_uee_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Guc_01_Cinnamon_A",
+    "class_name": "commodities_drink_can_guc_01_cinnamon_a",
+    "filename": "entities/commodities/food/commodities_drink_can_guc_01_cinnamon_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Gg_01_Vitality_A",
+    "class_name": "commodities_drink_bottle_gg_01_vitality_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_gg_01_vitality_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Can_Guc_01_Mocha_A",
+    "class_name": "commodities_drink_can_guc_01_mocha_a",
+    "filename": "entities/commodities/food/commodities_drink_can_guc_01_mocha_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Box_Bbk_01_A",
+    "class_name": "commodities_food_box_bbk_01_a",
+    "filename": "entities/commodities/food/commodities_food_box_bbk_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Drink_Bottle_Gg_01_Warrior_A",
+    "class_name": "commodities_drink_bottle_gg_01_warrior_a",
+    "filename": "entities/commodities/food/commodities_drink_bottle_gg_01_warrior_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Bar_Karoby_01_Cranberry_A",
+    "class_name": "commodities_food_bar_karoby_01_cranberry_a",
+    "filename": "entities/commodities/food/commodities_food_bar_karoby_01_cranberry_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "COMMODITIES_Food_Sachet_Omni_01_A",
+    "class_name": "commodities_food_sachet_omni_01_a",
+    "filename": "entities/commodities/food/commodities_food_sachet_omni_01_a.xml",
+    "type": "Food",
+    "source": "dcb"
+  },
+  {
+    "name": "FREEZE",
+    "class_name": "freeze",
+    "filename": "entities/commodities/vice/freeze.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "ETAM",
+    "class_name": "etam",
+    "filename": "entities/commodities/vice/etam.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "DOPPLE",
+    "class_name": "dopple",
+    "filename": "entities/commodities/vice/dopple.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "GLOW",
+    "class_name": "glow",
+    "filename": "entities/commodities/vice/glow.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "WIDOW",
+    "class_name": "widow",
+    "filename": "entities/commodities/vice/widow.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "ALTRUCIATOXIN",
+    "class_name": "altruciatoxin",
+    "filename": "entities/commodities/vice/altruciatoxin.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "ALTRUCIATOXIN_Unprocessed",
+    "class_name": "altruciatoxin_unprocessed",
+    "filename": "entities/commodities/vice/altruciatoxin_unprocessed.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "NEON",
+    "class_name": "neon",
+    "filename": "entities/commodities/vice/neon.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "DISTILLEDSPIRITS",
+    "class_name": "distilledspirits",
+    "filename": "entities/commodities/vice/distilledspirits.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "MALA",
+    "class_name": "mala",
+    "filename": "entities/commodities/vice/mala.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "THRUST",
+    "class_name": "thrust",
+    "filename": "entities/commodities/vice/thrust.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "ZIP",
+    "class_name": "zip",
+    "filename": "entities/commodities/vice/zip.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "SLAM",
+    "class_name": "slam",
+    "filename": "entities/commodities/vice/slam.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "STIMS",
+    "class_name": "stims",
+    "filename": "entities/commodities/vice/stims.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "MAZE",
+    "class_name": "maze",
+    "filename": "entities/commodities/vice/maze.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "SLAM_Uncut",
+    "class_name": "slam_uncut",
+    "filename": "entities/commodities/vice/slam_uncut.xml",
+    "type": "Vice",
+    "source": "dcb"
+  },
+  {
+    "name": "SLAM_1",
+    "class_name": "slam_1",
+    "filename": "entities/commodities/vice/slam_1.xml",
+    "type": "Vice",
+    "source": "dcb"
+  }
+]

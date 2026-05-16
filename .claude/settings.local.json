@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"C:\\\\Users\\\\antho\\\\Documents\\\\sc-tracker\"; $proc = Start-Process -FilePath \".\\\\unp4k.exe\" -ArgumentList '\"E:\\\\StarCitizen\\\\PTU\\\\Data.p4k\"', '\"C:\\\\Users\\\\antho\\\\Documents\\\\scdata\\\\extracted\"' -PassThru -NoNewWindow; Start-Sleep 10; Get-ChildItem \"C:\\\\Users\\\\antho\\\\Documents\\\\scdata\\\\extracted\" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 5 FullName; $proc.Kill\\(\\))",
+      "PowerShell(cd \"C:\\\\Users\\\\antho\\\\Documents\\\\sc-tracker\"; $before = \\(ls -Recurse | Measure-Object\\).Count; & .\\\\unp4k.exe \"E:\\\\StarCitizen\\\\PTU\\\\Data.p4k\" \"extracted_test\"; Start-Sleep 3; $after = \\(ls -Recurse | Measure-Object\\).Count; \"Avant: $before | Après: $after\"; ls | Where-Object { $_.Name -eq \"extracted_test\" -or $_.Name -eq \"Data\" })",
+      "PowerShell(cmd /c \"dir C:\\\\Users\\\\antho\\\\Documents\\\\sc-tracker /s /b /o-d\" 2>&1)",
+      "PowerShell(cmd /c \"dir C:\\\\Users\\\\antho\\\\Documents\\\\sc-tracker\\\\data\\\\Libs /s /b\" 2>&1)",
+      "PowerShell(cmd /c \"dir C:\\\\Users\\\\antho\\\\Documents\\\\sc-tracker\\\\data\\\\Libs\\\\Foundry\\\\Records\\\\entities /s /b /ad\" 2>&1)",
+      "PowerShell(cmd /c \"dir C:\\\\Users\\\\antho\\\\Documents\\\\sc-tracker\\\\data\\\\Libs\\\\Foundry\\\\Records /s /b /ad\" 2>&1)",
+      "WebFetch(domain:www.spviewer.eu)"
+    ]
+  }
+}

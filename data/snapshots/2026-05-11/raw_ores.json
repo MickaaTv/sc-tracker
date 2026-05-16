@@ -1,0 +1,114 @@
+[
+  {
+    "name": "RAW_Taranite",
+    "class_name": "raw_taranite",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_taranite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Diamond",
+    "class_name": "raw_diamond",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_diamond.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Corundum",
+    "class_name": "raw_corundum",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_corundum.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Quantainium",
+    "class_name": "raw_quantainium",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_quantainium.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Beryl",
+    "class_name": "raw_beryl",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_beryl.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Quartz",
+    "class_name": "raw_quartz",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_quartz.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Hephaestanite",
+    "class_name": "raw_hephaestanite",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_hephaestanite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Bexalite",
+    "class_name": "raw_bexalite",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_bexalite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Laranite",
+    "class_name": "raw_laranite",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_laranite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "ALUMINUM_Ore",
+    "class_name": "aluminum_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/aluminum_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "GOLD_Ore",
+    "class_name": "gold_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/gold_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "BORASE_Ore",
+    "class_name": "borase_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/borase_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "COPPER_Ore",
+    "class_name": "copper_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/copper_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "TITANIUM_Ore",
+    "class_name": "titanium_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/titanium_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "AGRICIUM_Ore",
+    "class_name": "agricium_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/agricium_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "TUNGSTEN_Ore",
+    "class_name": "tungsten_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/tungsten_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  }
+]

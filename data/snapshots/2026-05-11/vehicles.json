@@ -1,0 +1,1901 @@
+[
+  {
+    "name": "ANVL_Ballista",
+    "display_name": "ANVL_Ballista",
+    "class_name": "anvl_ballista",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 4,
+    "mass": 33276.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_torpedo_turret",
+        "type": "Turret",
+        "min_size": 9,
+        "max_size": 9,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_turret",
+        "type": "Turret",
+        "min_size": 4,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access_support",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "ANVL_Centurion",
+    "display_name": "ANVL_Centurion",
+    "class_name": "anvl_centurion",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 4,
+    "mass": 33276.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_power_plant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_power_plant_s1",
+        "type": "PowerPlant",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler_rear",
+        "type": "Cooler",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler_rear_2",
+        "type": "Cooler",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator_left",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator_right",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_remote_turret",
+        "type": "Turret",
+        "min_size": 9,
+        "max_size": 9,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_turret",
+        "type": "Turret",
+        "min_size": 4,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_battery",
+        "type": "Battery",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_cockpit_01",
+        "type": "Usable",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_cockpit_02",
+        "type": "Usable",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "ANVL_Spartan",
+    "display_name": "ANVL_Spartan",
+    "class_name": "anvl_spartan",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 4,
+    "mass": 36276.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_power_plant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator_left",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator_right",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_turret",
+        "type": "Turret",
+        "min_size": 4,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "ARGO_CSV",
+    "display_name": "ARGO CSV",
+    "class_name": "argo_csv",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 1000.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_power_plant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_battery",
+        "type": "Battery",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_comp_computer",
+        "type": "Misc",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_comp_lifesupport",
+        "type": "Misc",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_comp_radar",
+        "type": "Misc",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "DRAK_Mule",
+    "display_name": "DRAK Mule",
+    "class_name": "drak_mule",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 2000.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_power_plant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_radar",
+        "type": "Radar",
+        "min_size": 0,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_batteries",
+        "type": "Powerplant - Power",
+        "min_size": 0,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weaponrack",
+        "type": "Door",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "GRIN_MXC",
+    "display_name": "GRIN MTC",
+    "class_name": "grin_mxc",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 13000.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_power_plant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_comp_radar",
+        "type": "Radar",
+        "min_size": 0,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_GRIN_MTC_Turret",
+        "type": "Turret",
+        "min_size": 1,
+        "max_size": 2,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_MTC_jumpseat_seataccess",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_battery",
+        "type": "Battery",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_comp_computer",
+        "type": "Avionics",
+        "min_size": 0,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_comp_lifesupport",
+        "type": "Misc",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "GRIN_PTV",
+    "display_name": "GRIN PTV",
+    "class_name": "grin_ptv",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 1500.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_cockpit_flair",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "GRIN_ROC",
+    "display_name": "GRIN ROC",
+    "class_name": "grin_roc",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 2000.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_cargo_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cargogrid_main",
+        "type": "Container",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_mining_arm",
+        "type": "UtilityTurret",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "GRIN_ROC_DS",
+    "display_name": "GRIN ROC-DS",
+    "class_name": "grin_roc_ds",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 2000.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_cargo_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cargogrid_main",
+        "type": "Container",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_mining_arm",
+        "type": "UtilityTurret",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "GRIN_STV",
+    "display_name": "GRIN_STV",
+    "class_name": "grin_stv",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 2500.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_power_plant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_radar",
+        "type": "Radar",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_driver",
+        "type": "Seat",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_passenger",
+        "type": "Seat",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_personal_inventory",
+        "type": "Cargo",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable",
+          "selfphys"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cargogrid_left",
+        "type": "Usable",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable",
+          "selfphys"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cargogrid_right",
+        "type": "Usable",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable",
+          "selfphys"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair",
+        "type": "Flair_Cockpit",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_computer",
+        "type": "Avionics",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_dashboard_driver",
+        "type": "SeatDashboard",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_int_main",
+        "type": "Room",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_scanner",
+        "type": "Scanner",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access_driver",
+        "type": "SeatAccess",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access_passenger",
+        "type": "SeatAccess",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_rack_left",
+        "type": "Usable",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_rack_right",
+        "type": "Usable",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "RSI_Lynx",
+    "display_name": "RSI_Lynx",
+    "class_name": "rsi_lynx",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 10372.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_powerplant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_turret_mount",
+        "type": "Turret",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable",
+          "center"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_door_sideDoor",
+        "type": "Door",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access_copilot",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access_pilot",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "RSI_Ursa_Rover",
+    "display_name": "RSI_Ursa_Rover",
+    "class_name": "rsi_ursa_rover",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 11972.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_powerplant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_radar",
+        "type": "Radar",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_turret_mount",
+        "type": "Turret",
+        "min_size": 2,
+        "max_size": 6,
+        "flags": [
+          "$uneditable",
+          "center"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_avionics_motherboard",
+        "type": "Avionics",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_avionics_motherboard2",
+        "type": "Avionics",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_door_ramp",
+        "type": "Door",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_door_sideDoor",
+        "type": "Door",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access",
+        "type": "SeatAccess",
+        "min_size": 1,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "TMBL_Cyclone",
+    "display_name": "TMBL Cyclone",
+    "class_name": "tmbl_cyclone",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 3084.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_module_attach",
+        "type": "TurretBase",
+        "min_size": 2,
+        "max_size": 6,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_personal_storage_left",
+        "type": "Cargo",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "editable",
+          "selfphys"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_personal_storage_right",
+        "type": "Cargo",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "Right",
+          "editable",
+          "selfphys"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_rack_left",
+        "type": "Usable",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_rack_right",
+        "type": "Usable",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "TMBL_Nova",
+    "display_name": "TMBL Nova",
+    "class_name": "tmbl_nova",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 4,
+    "mass": 73190.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_power_plant_01",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_power_plant_02",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_power_plant_03",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler_01",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler_02",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator_01",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator_02",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator_03",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_primary_turret",
+        "type": "Turret",
+        "min_size": 5,
+        "max_size": 5,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_secondary_turret",
+        "type": "Turret",
+        "min_size": 4,
+        "max_size": 4,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_rack",
+        "type": "Usable",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "TMBL_Storm",
+    "display_name": "TMBL Storm",
+    "class_name": "tmbl_storm",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 3,
+    "mass": 54230.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_powerplant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_shield_generator",
+        "type": "Shield",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_radar",
+        "type": "Radar",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_primary_turret",
+        "type": "Turret",
+        "min_size": 3,
+        "max_size": 3,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_personal_storage",
+        "type": "Cargo",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "editable",
+          "selfphys"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair_hang",
+        "type": "Flair_Cockpit",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_computer",
+        "type": "Misc",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_fuel_port",
+        "type": "Door",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_large_weapon_rack",
+        "type": "Usable",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_rack_geo",
+        "type": "Usable",
+        "min_size": 1,
+        "max_size": 1,
+        "flags": [
+          "editable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "grin_utv",
+    "display_name": "GRIN_UTV",
+    "class_name": "grin_utv",
+    "sub_type": "Vehicle_GroundVehicle",
+    "size": 1,
+    "mass": 2500.0,
+    "hardpoints": [
+      {
+        "name": "hardpoint_power_plant",
+        "type": "PowerPlant",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cooler",
+        "type": "Cooler",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_radar",
+        "type": "Radar",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_driver",
+        "type": "Seat",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_passenger",
+        "type": "Seat",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_personal_inventory",
+        "type": "Cargo",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable",
+          "selfphys"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cargogrid",
+        "type": "CargoGrid",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_cockpit_flair",
+        "type": "Flair_Cockpit",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_computer",
+        "type": "Avionics",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_dashboard_driver",
+        "type": "SeatDashboard",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_paint",
+        "type": "Paints",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$editable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_relay",
+        "type": "Relay",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access_driver",
+        "type": "SeatAccess",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_seat_access_passenger",
+        "type": "SeatAccess",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_rack_left",
+        "type": "Usable",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      },
+      {
+        "name": "hardpoint_weapon_rack_right",
+        "type": "Usable",
+        "min_size": 0,
+        "max_size": 0,
+        "flags": [
+          "$uneditable"
+        ],
+        "default_item": null
+      }
+    ],
+    "source": "p4k"
+  },
+  {
+    "name": "GRIN_Mdc",
+    "class_name": "grin_mdc",
+    "filename": "entities/groundvehicles/grin_mdc.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Mtc",
+    "class_name": "grin_mtc",
+    "filename": "entities/groundvehicles/grin_mtc.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "TMBL_Storm_Aa",
+    "class_name": "tmbl_storm_aa",
+    "filename": "entities/groundvehicles/tmbl_storm_aa.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "ARGO_Csv_Cargo",
+    "class_name": "argo_csv_cargo",
+    "filename": "entities/groundvehicles/argo_csv_cargo.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "ANVL_Ballista_Snowblind",
+    "class_name": "anvl_ballista_snowblind",
+    "filename": "entities/groundvehicles/anvl_ballista_snowblind.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "ANVL_Ballista_Dunestalker",
+    "class_name": "anvl_ballista_dunestalker",
+    "filename": "entities/groundvehicles/anvl_ballista_dunestalker.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "RSI_Ursa_Rover_Prison",
+    "class_name": "rsi_ursa_rover_prison",
+    "filename": "entities/groundvehicles/rsi_ursa_rover_prison.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "RSI_Ursa_Rover_Emerald",
+    "class_name": "rsi_ursa_rover_emerald",
+    "filename": "entities/groundvehicles/rsi_ursa_rover_emerald.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "RSI_Ursa_Medivac",
+    "class_name": "rsi_ursa_medivac",
+    "filename": "entities/groundvehicles/rsi_ursa_medivac.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Ptv_Nocrimesagainst",
+    "class_name": "grin_ptv_nocrimesagainst",
+    "filename": "entities/groundvehicles/grin_ptv_nocrimesagainst.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "TMBL_Cyclone_Indestructible",
+    "class_name": "tmbl_cyclone_indestructible",
+    "filename": "entities/groundvehicles/tmbl_cyclone_indestructible.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "TMBL_Cyclone_Rn",
+    "class_name": "tmbl_cyclone_rn",
+    "filename": "entities/groundvehicles/tmbl_cyclone_rn.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "TMBL_Cyclone_Aa",
+    "class_name": "tmbl_cyclone_aa",
+    "filename": "entities/groundvehicles/tmbl_cyclone_aa.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "TMBL_Cyclone_Tr",
+    "class_name": "tmbl_cyclone_tr",
+    "filename": "entities/groundvehicles/tmbl_cyclone_tr.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "TMBL_Cyclone_Mt",
+    "class_name": "tmbl_cyclone_mt",
+    "filename": "entities/groundvehicles/tmbl_cyclone_mt.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "TMBL_Cyclone_Rc",
+    "class_name": "tmbl_cyclone_rc",
+    "filename": "entities/groundvehicles/tmbl_cyclone_rc.xml",
+    "type": "Ground",
+    "source": "dcb"
+  },
+  {
+    "name": "RSI_Ursa_Medivac_Stealth",
+    "class_name": "rsi_ursa_medivac_stealth",
+    "filename": "entities/groundvehicles/rsi_ursa_medivac_stealth.xml",
+    "type": "Ground",
+    "source": "dcb"
+  }
+]

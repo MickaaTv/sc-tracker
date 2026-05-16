@@ -1,0 +1,67 @@
+{
+  "name": "sc-tracker-ui",
+  "version": "1.0.0",
+  "description": "Star Citizen Tracker — desktop app",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "electron-vite build",
+    "electron:build": "electron-vite build && electron-builder"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "cross-env": "^10.1.0",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^2.3.0"
+  },
+  "build": {
+    "appId": "com.sctracker.app",
+    "productName": "SC Tracker",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "out/**"
+    ],
+    "win": {
+      "target": "portable"
+    },
+    "extraResources": [
+      {
+        "from": "../venv",
+        "to": "venv",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "../data",
+        "to": "data",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "../src",
+        "to": "src",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "../api",
+        "to": "api",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ]
+  }
+}

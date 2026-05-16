@@ -1,0 +1,4678 @@
+[
+  {
+    "name": "SKIN_Space_Kitty",
+    "class_name": "skin_space_kitty",
+    "filename": "entities/scitem/weapons/appearance_modifier/skin_space_kitty.xml",
+    "type": "Appearance_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "SKIN_Gold",
+    "class_name": "skin_gold",
+    "filename": "entities/scitem/weapons/appearance_modifier/skin_gold.xml",
+    "type": "Appearance_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Narrow",
+    "class_name": "weapon_underbarrel_light_narrow",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_narrow.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KNIFEMELEECOMBAT",
+    "class_name": "knifemeleecombat",
+    "filename": "entities/scitem/weapons/melee/knifemeleecombat.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Special_Ballistic_02_Missile",
+    "class_name": "apar_special_ballistic_02_missile",
+    "filename": "entities/scitem/weapons/magazines/apar_special_ballistic_02_missile.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Wide",
+    "class_name": "weapon_underbarrel_light_wide",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_wide.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Ltp_Kinetic_Nocarry",
+    "class_name": "behr_ltp_kinetic_nocarry",
+    "filename": "entities/scitem/weapons/mines/lasertripmines/behr_ltp_kinetic_nocarry.xml",
+    "type": "Mines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Ltp_Kinetic_01",
+    "class_name": "behr_ltp_kinetic_01",
+    "filename": "entities/scitem/weapons/mines/lasertripmines/behr_ltp_kinetic_01.xml",
+    "type": "Mines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Ltp_Kinetic_01_Miningbase",
+    "class_name": "behr_ltp_kinetic_01_miningbase",
+    "filename": "entities/scitem/weapons/devices/behr_ltp_kinetic_01_miningbase.xml",
+    "type": "Devices",
+    "source": "dcb"
+  },
+  {
+    "name": "RKHM_Dply_Shield_01_Miningbase",
+    "class_name": "rkhm_dply_shield_01_miningbase",
+    "filename": "entities/scitem/weapons/devices/rkhm_dply_shield_01_miningbase.xml",
+    "type": "Devices",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Sniper_Energy_01_Collector01_Prop",
+    "class_name": "volt_sniper_energy_01_collector01_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_sniper_energy_01_collector01_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Shotgun_Ballistic_01_Reward01_Prop",
+    "class_name": "gmni_shotgun_ballistic_01_reward01_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_shotgun_ballistic_01_reward01_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Rifle_Multi_01_Collector_Prop",
+    "class_name": "none_rifle_multi_01_collector_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/none_rifle_multi_01_collector_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Collector01_Prop",
+    "class_name": "gmni_rifle_ballistic_01_collector01_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01_collector01_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Pistol_Ballistic_01_Iae2023_Prop",
+    "class_name": "ksar_pistol_ballistic_01_iae2023_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_pistol_ballistic_01_iae2023_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Store01_Prop",
+    "class_name": "klwe_rifle_energy_01_store01_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_store01_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Iae2023_Prop",
+    "class_name": "ksar_rifle_energy_01_iae2023_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_iae2023_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Iae2023_Prop",
+    "class_name": "gmni_rifle_ballistic_01_iae2023_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01_iae2023_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Collector01_Prop",
+    "class_name": "volt_shotgun_energy_01_collector01_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_collector01_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Special_Ballistic_01_Collector01_Prop",
+    "class_name": "none_special_ballistic_01_collector01_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/none_special_ballistic_01_collector01_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_Iae2501_Prop",
+    "class_name": "behr_smg_ballistic_01_iae2501_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_iae2501_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Pistol_Ballistic_01_Collector01_Prop",
+    "class_name": "none_pistol_ballistic_01_collector01_prop",
+    "filename": "entities/scitem/weapons/fps_weapons/none_pistol_ballistic_01_collector01_prop.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Narrow_Blue_01",
+    "class_name": "weapon_underbarrel_light_narrow_blue_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_narrow_blue_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Narrow_Gold_01",
+    "class_name": "weapon_underbarrel_light_narrow_gold_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_narrow_gold_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Narrow_Darkblue_01",
+    "class_name": "weapon_underbarrel_light_narrow_darkblue_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_narrow_darkblue_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Narrow_Red_01",
+    "class_name": "weapon_underbarrel_light_narrow_red_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_narrow_red_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Narrow_Purple_01",
+    "class_name": "weapon_underbarrel_light_narrow_purple_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_narrow_purple_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Apar_Aa_Ground_Destructable_Pu",
+    "class_name": "turret_automated_apar_aa_ground_destructable_pu",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_apar_aa_ground_destructable_pu.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Antipersonnel_Brra_Ground",
+    "class_name": "turret_antipersonnel_brra_ground",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_antipersonnel_brra_ground.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Laserbeam_S12_Ground_Destructible_Tsg",
+    "class_name": "turret_unmanned_laserbeam_s12_ground_destructible_tsg",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_laserbeam_s12_ground_destructible_tsg.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Mag",
+    "class_name": "ksar_rifle_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/ksar_rifle_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Lmg_Energy_01_Mag",
+    "class_name": "klwe_lmg_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/klwe_lmg_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Lmg_Ballistic_01_Mag",
+    "class_name": "behr_lmg_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/behr_lmg_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Mag",
+    "class_name": "gmni_rifle_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/gmni_rifle_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Smg_Energy_01_Mag",
+    "class_name": "none_smg_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/none_smg_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_Resource_Healing_01",
+    "class_name": "grin_multitool_resource_healing_01",
+    "filename": "entities/scitem/weapons/magazines/grin_multitool_resource_healing_01.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Shotgun_Ballistic_01_Mag",
+    "class_name": "gmni_shotgun_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/gmni_shotgun_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Mag",
+    "class_name": "volt_rifle_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/volt_rifle_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Tractor_01_Mag",
+    "class_name": "grin_tractor_01_mag",
+    "filename": "entities/scitem/weapons/magazines/grin_tractor_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Lmg_Ballistic_01_Mag",
+    "class_name": "none_lmg_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/none_lmg_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_Resource_Salvage_Repair_01",
+    "class_name": "grin_multitool_resource_salvage_repair_01",
+    "filename": "entities/scitem/weapons/magazines/grin_multitool_resource_salvage_repair_01.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_Vial_01",
+    "class_name": "crlf_medgun_vial_01",
+    "filename": "entities/scitem/weapons/magazines/crlf_medgun_vial_01.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Shotgun_Ballistic_01_Mag",
+    "class_name": "none_shotgun_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/none_shotgun_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Shotgun_Ballistic_01_Mag",
+    "class_name": "behr_shotgun_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/behr_shotgun_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Tool_01_Mag",
+    "class_name": "grin_tool_01_mag",
+    "filename": "entities/scitem/weapons/magazines/grin_tool_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Sniper_Ballistic_01_Mag",
+    "class_name": "behr_sniper_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/behr_sniper_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Special_Ballistic_01_Rocket",
+    "class_name": "none_special_ballistic_01_rocket",
+    "filename": "entities/scitem/weapons/magazines/none_special_ballistic_01_rocket.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Tool_Resource_Salvage_Repair_01",
+    "class_name": "grin_tool_resource_salvage_repair_01",
+    "filename": "entities/scitem/weapons/magazines/grin_tool_resource_salvage_repair_01.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_Mag",
+    "class_name": "behr_smg_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/behr_smg_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KEGR_Fire_Extinguisher_01_Mag",
+    "class_name": "kegr_fire_extinguisher_01_mag",
+    "filename": "entities/scitem/weapons/magazines/kegr_fire_extinguisher_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_Energy_01_Mag",
+    "class_name": "grin_multitool_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/grin_multitool_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01_Mag",
+    "class_name": "behr_rifle_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/behr_rifle_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Mag",
+    "class_name": "volt_shotgun_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/volt_shotgun_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Sniper_Energy_01_Mag",
+    "class_name": "volt_sniper_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/volt_sniper_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_02_Mag",
+    "class_name": "behr_rifle_ballistic_02_mag",
+    "filename": "entities/scitem/weapons/magazines/behr_rifle_ballistic_02_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Sniper_Ballistic_01_Mag",
+    "class_name": "ksar_sniper_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/ksar_sniper_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "HDGW_Pistol_Ballistic_01_Mag",
+    "class_name": "hdgw_pistol_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/hdgw_pistol_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_Mag",
+    "class_name": "klwe_pistol_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/klwe_pistol_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Special_Ballistic_01_Mag",
+    "class_name": "apar_special_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/apar_special_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Mag",
+    "class_name": "gmni_pistol_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/gmni_pistol_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Lmg_Energy_01_Mag",
+    "class_name": "volt_lmg_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/volt_lmg_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Mag",
+    "class_name": "volt_smg_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/volt_smg_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Mag",
+    "class_name": "volt_pistol_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/volt_pistol_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Crossbow_Ballistic_01_Mag",
+    "class_name": "utfl_crossbow_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/utfl_crossbow_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_02_Mag_Civilian",
+    "class_name": "behr_rifle_ballistic_02_mag_civilian",
+    "filename": "entities/scitem/weapons/magazines/behr_rifle_ballistic_02_mag_civilian.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Sniper_Energy_01_Mag",
+    "class_name": "lbco_sniper_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/lbco_sniper_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Mag",
+    "class_name": "ksar_smg_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/ksar_smg_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Sniper_Ballistic_01_Mag",
+    "class_name": "gmni_sniper_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/gmni_sniper_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_01_Mag",
+    "class_name": "vlk_spewgun_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/vlk_spewgun_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Mag",
+    "class_name": "klwe_rifle_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/klwe_rifle_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Pistol_Ballistic_01_Mag",
+    "class_name": "ksar_pistol_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/ksar_pistol_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Pistol_Ballistic_01_Mag",
+    "class_name": "behr_pistol_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/behr_pistol_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Special_Ballistic_02_Mag",
+    "class_name": "apar_special_ballistic_02_mag",
+    "filename": "entities/scitem/weapons/magazines/apar_special_ballistic_02_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Pistol_Energy_01_Mag",
+    "class_name": "lbco_pistol_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/lbco_pistol_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Glauncher_Ballistic_01_Mag",
+    "class_name": "behr_glauncher_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/behr_glauncher_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Ballistic_01_Mag",
+    "class_name": "ksar_shotgun_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/ksar_shotgun_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01_Mag",
+    "class_name": "gmni_smg_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/gmni_smg_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Rifle_Multi_01_Mag",
+    "class_name": "none_rifle_multi_01_mag",
+    "filename": "entities/scitem/weapons/magazines/none_rifle_multi_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GLSN_Shotgun_Ballistic_01_Mag",
+    "class_name": "glsn_shotgun_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/glsn_shotgun_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_Mag",
+    "class_name": "klwe_sniper_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/klwe_sniper_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Pistol_Ballistic_01_Mag",
+    "class_name": "none_pistol_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/none_pistol_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Smg_Energy_01_Mag",
+    "class_name": "klwe_smg_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/klwe_smg_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Lmg_Ballistic_01_Mag",
+    "class_name": "gmni_lmg_ballistic_01_mag",
+    "filename": "entities/scitem/weapons/magazines/gmni_lmg_ballistic_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Mag",
+    "class_name": "ksar_shotgun_energy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/ksar_shotgun_energy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "SASU_Pistol_Toy_01_Mag",
+    "class_name": "sasu_pistol_toy_01_mag",
+    "filename": "entities/scitem/weapons/magazines/sasu_pistol_toy_01_mag.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KNIFEMELEECOMBAT_Gungame",
+    "class_name": "knifemeleecombat_gungame",
+    "filename": "entities/scitem/weapons/melee/knifemeleecombat_gungame.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Melee_01",
+    "class_name": "ksar_melee_01",
+    "filename": "entities/scitem/weapons/melee/ksar_melee_01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "VNCL_Melee_01",
+    "class_name": "vncl_melee_01",
+    "filename": "entities/scitem/weapons/melee/vncl_melee_01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Melee_01",
+    "class_name": "apar_melee_01",
+    "filename": "entities/scitem/weapons/melee/apar_melee_01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "BANU_Melee_03",
+    "class_name": "banu_melee_03",
+    "filename": "entities/scitem/weapons/melee/banu_melee_03.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "BANU_Melee_04",
+    "class_name": "banu_melee_04",
+    "filename": "entities/scitem/weapons/melee/banu_melee_04.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Melee_01",
+    "class_name": "none_melee_01",
+    "filename": "entities/scitem/weapons/melee/none_melee_01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "BANU_Melee_02",
+    "class_name": "banu_melee_02",
+    "filename": "entities/scitem/weapons/melee/banu_melee_02.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Melee_01",
+    "class_name": "utfl_melee_01",
+    "filename": "entities/scitem/weapons/melee/utfl_melee_01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "BANU_Melee_01",
+    "class_name": "banu_melee_01",
+    "filename": "entities/scitem/weapons/melee/banu_melee_01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "MULTITOOL_Attachment",
+    "class_name": "multitool_attachment",
+    "filename": "entities/scitem/weapons/weapon_modifier/multitool_attachment.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BARREL_Attachment",
+    "class_name": "barrel_attachment",
+    "filename": "entities/scitem/weapons/weapon_modifier/barrel_attachment.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Brra_Ap_Ground_Prison",
+    "class_name": "turret_automated_brra_ap_ground_prison",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_brra_ap_ground_prison.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "MINING_Gadget_Shin_Sabir",
+    "class_name": "mining_gadget_shin_sabir",
+    "filename": "entities/scitem/weapons/devices/mining_gadget_shin_sabir.xml",
+    "type": "Devices",
+    "source": "dcb"
+  },
+  {
+    "name": "MINING_Gadget_Grin_Optimax",
+    "class_name": "mining_gadget_grin_optimax",
+    "filename": "entities/scitem/weapons/devices/mining_gadget_grin_optimax.xml",
+    "type": "Devices",
+    "source": "dcb"
+  },
+  {
+    "name": "MINING_Gadget_Grin_Waveshift",
+    "class_name": "mining_gadget_grin_waveshift",
+    "filename": "entities/scitem/weapons/devices/mining_gadget_grin_waveshift.xml",
+    "type": "Devices",
+    "source": "dcb"
+  },
+  {
+    "name": "MINING_Gadget_Thcn_Stalwart",
+    "class_name": "mining_gadget_thcn_stalwart",
+    "filename": "entities/scitem/weapons/devices/mining_gadget_thcn_stalwart.xml",
+    "type": "Devices",
+    "source": "dcb"
+  },
+  {
+    "name": "MINING_Gadget_Thcn_Boremax",
+    "class_name": "mining_gadget_thcn_boremax",
+    "filename": "entities/scitem/weapons/devices/mining_gadget_thcn_boremax.xml",
+    "type": "Devices",
+    "source": "dcb"
+  },
+  {
+    "name": "MINING_Gadget_Shin_Okunis",
+    "class_name": "mining_gadget_shin_okunis",
+    "filename": "entities/scitem/weapons/devices/mining_gadget_shin_okunis.xml",
+    "type": "Devices",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Prx_Kinetic_01",
+    "class_name": "behr_prx_kinetic_01",
+    "filename": "entities/scitem/weapons/mines/proximitymines/behr_prx_kinetic_01.xml",
+    "type": "Mines",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Wide_Gold_01",
+    "class_name": "weapon_underbarrel_light_wide_gold_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_wide_gold_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Wide_Purple_01",
+    "class_name": "weapon_underbarrel_light_wide_purple_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_wide_purple_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Wide_Darkblue_01",
+    "class_name": "weapon_underbarrel_light_wide_darkblue_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_wide_darkblue_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Wide_Red_01",
+    "class_name": "weapon_underbarrel_light_wide_red_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_wide_red_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPON_Underbarrel_Light_Wide_Blue_01",
+    "class_name": "weapon_underbarrel_light_wide_blue_01",
+    "filename": "entities/scitem/weapons/weapon_modifier/weapon_underbarrel_light_wide_blue_01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Ltp_Kinetic_Nocarry_5m",
+    "class_name": "behr_ltp_kinetic_nocarry_5m",
+    "filename": "entities/scitem/weapons/mines/lasertripmines/behr_ltp_kinetic_nocarry_5m.xml",
+    "type": "Mines",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Taln_Aa_Ground_Missiles_Destructible_Hos",
+    "class_name": "turret_automated_taln_aa_ground_missiles_destructible_hos",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_taln_aa_ground_missiles_destructible_hos.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Taln_Aa_Ground_Missiles_Destructible_Psec_Crusader",
+    "class_name": "turret_automated_taln_aa_ground_missiles_destructible_psec_crusader",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_taln_aa_ground_missiles_destructible_psec_crusader.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Taln_Aa_Ground_Missiles_Destructible_Uee",
+    "class_name": "turret_automated_taln_aa_ground_missiles_destructible_uee",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_taln_aa_ground_missiles_destructible_uee.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Taln_Aa_Ground_Missiles_Destructible_Securitynetwork",
+    "class_name": "turret_automated_taln_aa_ground_missiles_destructible_securitynetwork",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_taln_aa_ground_missiles_destructible_securitynetwork.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Brra_Ap_Ground_Asd",
+    "class_name": "turret_automated_brra_ap_ground_asd",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_brra_ap_ground_asd.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Pu_Civ_Lawful",
+    "class_name": "turret_automated_kbar_aa_ground_pu_civ_lawful",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_pu_civ_lawful.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Kbar_Aa_Ground_Neu_Drlct",
+    "class_name": "turret_unmanned_kbar_aa_ground_neu_drlct",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_kbar_aa_ground_neu_drlct.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Kbar_Aa_Ground_Tow_Hos",
+    "class_name": "turret_unmanned_kbar_aa_ground_tow_hos",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_kbar_aa_ground_tow_hos.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Kbar_Aa_Ground_Pu_Hos",
+    "class_name": "turret_unmanned_kbar_aa_ground_pu_hos",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_kbar_aa_ground_pu_hos.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Kbar_Aa_Ground_Ea",
+    "class_name": "turret_unmanned_kbar_aa_ground_ea",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_kbar_aa_ground_ea.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_Resource_Salvage_Repair_01_Filled",
+    "class_name": "grin_multitool_resource_salvage_repair_01_filled",
+    "filename": "entities/scitem/weapons/magazines/grin_multitool_resource_salvage_repair_01_filled.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "AMMOBOX_Gats_Ballisticgatling_Mounted_S1",
+    "class_name": "ammobox_gats_ballisticgatling_mounted_s1",
+    "filename": "entities/scitem/weapons/magazines/ammobox_gats_ballisticgatling_mounted_s1.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Tool_Resource_Salvage_Repair_01_Filled",
+    "class_name": "grin_tool_resource_salvage_repair_01_filled",
+    "filename": "entities/scitem/weapons/magazines/grin_tool_resource_salvage_repair_01_filled.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_01_Mag_Juvi",
+    "class_name": "vlk_spewgun_ballistic_01_mag_juvi",
+    "filename": "entities/scitem/weapons/magazines/vlk_spewgun_ballistic_01_mag_juvi.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_01_Mag_Adult",
+    "class_name": "vlk_spewgun_ballistic_01_mag_adult",
+    "filename": "entities/scitem/weapons/magazines/vlk_spewgun_ballistic_01_mag_adult.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "SASU_Pistol_Toy_01_Mag_Ea_Elim",
+    "class_name": "sasu_pistol_toy_01_mag_ea_elim",
+    "filename": "entities/scitem/weapons/magazines/sasu_pistol_toy_01_mag_ea_elim.xml",
+    "type": "Magazines",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Melee_01_Brown01",
+    "class_name": "ksar_melee_01_brown01",
+    "filename": "entities/scitem/weapons/melee/ksar_melee_01_brown01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Melee_01_Orange01",
+    "class_name": "ksar_melee_01_orange01",
+    "filename": "entities/scitem/weapons/melee/ksar_melee_01_orange01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Melee_01_Red01",
+    "class_name": "ksar_melee_01_red01",
+    "filename": "entities/scitem/weapons/melee/ksar_melee_01_red01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Melee_01_Blue01",
+    "class_name": "ksar_melee_01_blue01",
+    "filename": "entities/scitem/weapons/melee/ksar_melee_01_blue01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "VNCL_Melee_01_Tint02",
+    "class_name": "vncl_melee_01_tint02",
+    "filename": "entities/scitem/weapons/melee/vncl_melee_01_tint02.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "VNCL_Melee_01_Store01",
+    "class_name": "vncl_melee_01_store01",
+    "filename": "entities/scitem/weapons/melee/vncl_melee_01_store01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "VNCL_Melee_01_Tint01",
+    "class_name": "vncl_melee_01_tint01",
+    "filename": "entities/scitem/weapons/melee/vncl_melee_01_tint01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "VNCL_Melee_01_Tint03",
+    "class_name": "vncl_melee_01_tint03",
+    "filename": "entities/scitem/weapons/melee/vncl_melee_01_tint03.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "RRS_Melee_01_Orange01",
+    "class_name": "rrs_melee_01_orange01",
+    "filename": "entities/scitem/weapons/melee/rrs_melee_01_orange01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "RRS_Melee_01_Fallout01",
+    "class_name": "rrs_melee_01_fallout01",
+    "filename": "entities/scitem/weapons/melee/rrs_melee_01_fallout01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Melee_01_Brown01",
+    "class_name": "utfl_melee_01_brown01",
+    "filename": "entities/scitem/weapons/melee/utfl_melee_01_brown01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Melee_01_Red01",
+    "class_name": "utfl_melee_01_red01",
+    "filename": "entities/scitem/weapons/melee/utfl_melee_01_red01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Melee_01_Grey01",
+    "class_name": "utfl_melee_01_grey01",
+    "filename": "entities/scitem/weapons/melee/utfl_melee_01_grey01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Melee_01_Gungame",
+    "class_name": "utfl_melee_01_gungame",
+    "filename": "entities/scitem/weapons/melee/utfl_melee_01_gungame.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "BANU_Melee_01_Green01",
+    "class_name": "banu_melee_01_green01",
+    "filename": "entities/scitem/weapons/melee/banu_melee_01_green01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "BANU_Melee_01_Red01",
+    "class_name": "banu_melee_01_red01",
+    "filename": "entities/scitem/weapons/melee/banu_melee_01_red01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "BANU_Melee_01_Blue01",
+    "class_name": "banu_melee_01_blue01",
+    "filename": "entities/scitem/weapons/melee/banu_melee_01_blue01.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Salvage_Repair",
+    "class_name": "grin_multitool_01_salvage_repair",
+    "filename": "entities/scitem/weapons/weapon_modifier/grin_multitool_01_salvage_repair.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Cutter",
+    "class_name": "grin_multitool_01_cutter",
+    "filename": "entities/scitem/weapons/weapon_modifier/grin_multitool_01_cutter.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Mining",
+    "class_name": "grin_multitool_01_mining",
+    "filename": "entities/scitem/weapons/weapon_modifier/grin_multitool_01_mining.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Healing",
+    "class_name": "grin_multitool_01_healing",
+    "filename": "entities/scitem/weapons/weapon_modifier/grin_multitool_01_healing.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Tractorbeam",
+    "class_name": "grin_multitool_01_tractorbeam",
+    "filename": "entities/scitem/weapons/weapon_modifier/grin_multitool_01_tractorbeam.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Binoculars_01_Fakeoptic",
+    "class_name": "behr_binoculars_01_fakeoptic",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_binoculars_01_fakeoptic.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Special_Ballistic_02",
+    "class_name": "apar_special_ballistic_02",
+    "filename": "entities/scitem/weapons/fps_weapons/apar_special_ballistic_02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Special_Ballistic_01",
+    "class_name": "none_special_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_special_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Special_Ballistic_01",
+    "class_name": "apar_special_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/apar_special_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Pistol_Ballistic_01",
+    "class_name": "ksar_pistol_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_pistol_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01",
+    "class_name": "volt_pistol_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Pistol_Ballistic_01",
+    "class_name": "none_pistol_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_pistol_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01",
+    "class_name": "klwe_pistol_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01",
+    "class_name": "gmni_pistol_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Pistol_Energy_01",
+    "class_name": "lbco_pistol_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_pistol_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "SASU_Pistol_Toy_01",
+    "class_name": "sasu_pistol_toy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/sasu_pistol_toy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Pistol_Ballistic_01",
+    "class_name": "behr_pistol_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_pistol_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "HDGW_Pistol_Ballistic_01",
+    "class_name": "hdgw_pistol_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/hdgw_pistol_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_01",
+    "class_name": "vlk_spewgun_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GATS_Ballisticgatling_Mounted_Ventilation_S1",
+    "class_name": "gats_ballisticgatling_mounted_ventilation_s1",
+    "filename": "entities/scitem/weapons/weapon_mounted/parts/gats_ballisticgatling_mounted_ventilation_s1.xml",
+    "type": "Weapon_mounted",
+    "source": "dcb"
+  },
+  {
+    "name": "GATS_Ballisticgatling_Mounted_Firingmechanism_S1",
+    "class_name": "gats_ballisticgatling_mounted_firingmechanism_s1",
+    "filename": "entities/scitem/weapons/weapon_mounted/parts/gats_ballisticgatling_mounted_firingmechanism_s1.xml",
+    "type": "Weapon_mounted",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Gren_Frag_01",
+    "class_name": "behr_gren_frag_01",
+    "filename": "entities/scitem/weapons/throwable/behr_gren_frag_01.xml",
+    "type": "Throwable",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Gren_Frag_01",
+    "class_name": "ksar_gren_frag_01",
+    "filename": "entities/scitem/weapons/throwable/ksar_gren_frag_01.xml",
+    "type": "Throwable",
+    "source": "dcb"
+  },
+  {
+    "name": "GATS_Ballisticgatling_Mounted_Powerarray_S1",
+    "class_name": "gats_ballisticgatling_mounted_powerarray_s1",
+    "filename": "entities/scitem/weapons/weapon_mounted/parts/gats_ballisticgatling_mounted_powerarray_s1.xml",
+    "type": "Weapon_mounted",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Taln_Aa_Ground_Missiles_Destructible_Hos_Crusader",
+    "class_name": "turret_automated_taln_aa_ground_missiles_destructible_hos_crusader",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_taln_aa_ground_missiles_destructible_hos_crusader.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Taln_Aa_Ground_Missiles_Destructible_Psectoninetails_Crusader",
+    "class_name": "turret_automated_taln_aa_ground_missiles_destructible_psectoninetails_crusader",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_taln_aa_ground_missiles_destructible_psectoninetails_crusader.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Taln_Aa_Ground_Missiles_Destructible_Uee_Citcon",
+    "class_name": "turret_automated_taln_aa_ground_missiles_destructible_uee_citcon",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_taln_aa_ground_missiles_destructible_uee_citcon.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Taln_Aa_Ground_Missiles_Destructible_Pyrooutposts",
+    "class_name": "turret_automated_taln_aa_ground_missiles_destructible_pyrooutposts",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_taln_aa_ground_missiles_destructible_pyrooutposts.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Taln_Aa_Ground_Missiles_Destructible_Hos_Chemline",
+    "class_name": "turret_automated_taln_aa_ground_missiles_destructible_hos_chemline",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_taln_aa_ground_missiles_destructible_hos_chemline.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Advocacy",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_advocacy",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_advocacy.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Securitynetwork",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_securitynetwork",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_securitynetwork.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Pu_Hos",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_pu_hos",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_pu_hos.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Pu_Civ_Semilawful",
+    "class_name": "turret_automated_kbar_aa_ground_pu_civ_semilawful",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_pu_civ_semilawful.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Uee",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_uee",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_uee.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Ninetails",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_ninetails",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_ninetails.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Advocacy",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_advocacy",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_advocacy.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Civ_Lawful",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_civ_lawful",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_civ_lawful.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Outpost",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_outpost",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_outpost.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Hos",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_hos",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_hos.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Securitynetwork",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_securitynetwork",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_securitynetwork.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Melee_01_Red01_Gungame",
+    "class_name": "utfl_melee_01_red01_gungame",
+    "filename": "entities/scitem/weapons/melee/utfl_melee_01_red01_gungame.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Optics_Holo_X2_S1",
+    "class_name": "klwe_optics_holo_x2_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_optics_holo_x2_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Optics_Holo_X3_S1",
+    "class_name": "klwe_optics_holo_x3_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_optics_holo_x3_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Holo_X2_S1",
+    "class_name": "nvtc_optics_holo_x2_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_holo_x2_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Optics_Holo_X3_S1",
+    "class_name": "volt_optics_holo_x3_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_optics_holo_x3_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Holo_X3_S1",
+    "class_name": "nvtc_optics_holo_x3_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_holo_x3_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Optics_Rdot_X1_S1",
+    "class_name": "klwe_optics_rdot_x1_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_optics_rdot_x1_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Holo_X1_S1",
+    "class_name": "nvtc_optics_holo_x1_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_holo_x1_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "WEAPONMOUNT_Nvtc_Optics_Holo_X1_S1",
+    "class_name": "weaponmount_nvtc_optics_holo_x1_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/weaponmount_nvtc_optics_holo_x1_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Optics_Holo_X1_S1",
+    "class_name": "volt_optics_holo_x1_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_optics_holo_x1_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Optics_Holo_X2_S1",
+    "class_name": "volt_optics_holo_x2_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_optics_holo_x2_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Optics_Holo_X1_5_S1",
+    "class_name": "klwe_optics_holo_x1_5_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_optics_holo_x1_5_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Optics_Holo_X2_S1",
+    "class_name": "behr_optics_holo_x2_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_optics_holo_x2_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Optics_Holo_X3_S1",
+    "class_name": "behr_optics_holo_x3_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_optics_holo_x3_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Rdot_X1_S1",
+    "class_name": "nvtc_optics_rdot_x1_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_rdot_x1_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Optics_Rdot_X1_S1",
+    "class_name": "behr_optics_rdot_x1_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_optics_rdot_x1_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Optics_Holo_X1_S1",
+    "class_name": "behr_optics_holo_x1_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_optics_holo_x1_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Binoculars_01_Fakeoptic_Collector",
+    "class_name": "behr_binoculars_01_fakeoptic_collector",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_binoculars_01_fakeoptic_collector.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Optics_Tsco_3_5x_S2",
+    "class_name": "klwe_optics_tsco_3_5x_s2",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_optics_tsco_3_5x_s2.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Optics_Tsco_X4_S2",
+    "class_name": "behr_optics_tsco_x4_s2",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_optics_tsco_x4_s2.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Optics_Tsco_X4_S2",
+    "class_name": "gmni_optics_tsco_x4_s2",
+    "filename": "entities/scitem/weapons/weapon_modifier/gmni_optics_tsco_x4_s2.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Tsco_X4_S2",
+    "class_name": "nvtc_optics_tsco_x4_s2",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_tsco_x4_s2.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Optics_Tsco_2_5x_S2",
+    "class_name": "klwe_optics_tsco_2_5x_s2",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_optics_tsco_2_5x_s2.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Optics_Tsco_X8_S3",
+    "class_name": "behr_optics_tsco_x8_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_optics_tsco_x8_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Optics_Disp_X8_S3",
+    "class_name": "klwe_optics_disp_x8_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_optics_disp_x8_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Optics_Tsco_X8_S3",
+    "class_name": "volt_optics_tsco_x8_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_optics_tsco_x8_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Tsco_X8_S3",
+    "class_name": "nvtc_optics_tsco_x8_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_tsco_x8_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Optics_Tsco_X8_S3",
+    "class_name": "gmni_optics_tsco_x8_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/gmni_optics_tsco_x8_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Optics_Tsco_X8_S3",
+    "class_name": "ksar_optics_tsco_x8_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/ksar_optics_tsco_x8_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Optics_Tsco_X16_S3",
+    "class_name": "lbco_optics_tsco_x16_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/lbco_optics_tsco_x16_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Optics_Tsco_X16_S3",
+    "class_name": "behr_optics_tsco_x16_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_optics_tsco_x16_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Ubarrel_Lasr_S1",
+    "class_name": "nvtc_ubarrel_lasr_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_ubarrel_lasr_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Ubarrel_Flsh_S1_04",
+    "class_name": "nvtc_ubarrel_flsh_s1_04",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_ubarrel_flsh_s1_04.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Ubarrel_Flsh_S1",
+    "class_name": "nvtc_ubarrel_flsh_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_ubarrel_flsh_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Ubarrel_Lasr_S1_02",
+    "class_name": "klwe_ubarrel_lasr_s1_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_ubarrel_lasr_s1_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Ubarrel_Flsh_S1_03",
+    "class_name": "nvtc_ubarrel_flsh_s1_03",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_ubarrel_flsh_s1_03.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Ubarrel_Flsh_S1",
+    "class_name": "volt_ubarrel_flsh_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_ubarrel_flsh_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Ubarrel_Flsh_S1",
+    "class_name": "klwe_ubarrel_flsh_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_ubarrel_flsh_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Ubarrel_Flsh_S1_02",
+    "class_name": "nvtc_ubarrel_flsh_s1_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_ubarrel_flsh_s1_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Ubarrel_Lasr_S1",
+    "class_name": "klwe_ubarrel_lasr_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/klwe_ubarrel_lasr_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Special_Ballistic_02_Mat01",
+    "class_name": "apar_special_ballistic_02_mat01",
+    "filename": "entities/scitem/weapons/fps_weapons/apar_special_ballistic_02_mat01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Special_Ballistic_01_Tint01",
+    "class_name": "none_special_ballistic_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_special_ballistic_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Special_Ballistic_01_Collector01",
+    "class_name": "none_special_ballistic_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_special_ballistic_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Special_Ballistic_01_Tint02",
+    "class_name": "none_special_ballistic_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/none_special_ballistic_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Special_Ballistic_01_Mat01",
+    "class_name": "apar_special_ballistic_01_mat01",
+    "filename": "entities/scitem/weapons/fps_weapons/apar_special_ballistic_01_mat01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Special_Ballistic_01_Black02",
+    "class_name": "apar_special_ballistic_01_black02",
+    "filename": "entities/scitem/weapons/fps_weapons/apar_special_ballistic_01_black02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "APAR_Special_Ballistic_01_Tan01",
+    "class_name": "apar_special_ballistic_01_tan01",
+    "filename": "entities/scitem/weapons/fps_weapons/apar_special_ballistic_01_tan01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Pistol_Ballistic_01_Purple_Pink01",
+    "class_name": "ksar_pistol_ballistic_01_purple_pink01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_pistol_ballistic_01_purple_pink01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Pistol_Ballistic_01_Iae2023",
+    "class_name": "ksar_pistol_ballistic_01_iae2023",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_pistol_ballistic_01_iae2023.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Pistol_Ballistic_01_Spc",
+    "class_name": "ksar_pistol_ballistic_01_spc",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_pistol_ballistic_01_spc.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Pistol_Ballistic_01_Headhunters01",
+    "class_name": "ksar_pistol_ballistic_01_headhunters01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_pistol_ballistic_01_headhunters01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Pistol_Ballistic_01_Yellow_Black01",
+    "class_name": "ksar_pistol_ballistic_01_yellow_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_pistol_ballistic_01_yellow_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Blue01",
+    "class_name": "volt_pistol_energy_01_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Black01",
+    "class_name": "volt_pistol_energy_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Tint02",
+    "class_name": "volt_pistol_energy_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Red_Orange01",
+    "class_name": "volt_pistol_energy_01_red_orange01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_red_orange01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Yellow01",
+    "class_name": "volt_pistol_energy_01_yellow01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_yellow01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Lumi01",
+    "class_name": "volt_pistol_energy_01_lumi01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_lumi01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Tint01",
+    "class_name": "volt_pistol_energy_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_White01",
+    "class_name": "volt_pistol_energy_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Grey01",
+    "class_name": "volt_pistol_energy_01_grey01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_grey01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Pistol_Energy_01_Red01",
+    "class_name": "volt_pistol_energy_01_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_pistol_energy_01_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Pistol_Ballistic_01_Tint03",
+    "class_name": "none_pistol_ballistic_01_tint03",
+    "filename": "entities/scitem/weapons/fps_weapons/none_pistol_ballistic_01_tint03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Pistol_Ballistic_01_Collector01",
+    "class_name": "none_pistol_ballistic_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_pistol_ballistic_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Pistol_Ballistic_01_Tint02",
+    "class_name": "none_pistol_ballistic_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/none_pistol_ballistic_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Pistol_Ballistic_01_Tint01",
+    "class_name": "none_pistol_ballistic_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_pistol_ballistic_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_Gold01",
+    "class_name": "klwe_pistol_energy_01_gold01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01_gold01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_Tan01",
+    "class_name": "klwe_pistol_energy_01_tan01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01_tan01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_Chromic01",
+    "class_name": "klwe_pistol_energy_01_chromic01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01_chromic01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_White01",
+    "class_name": "klwe_pistol_energy_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_Black01",
+    "class_name": "klwe_pistol_energy_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_Black02",
+    "class_name": "klwe_pistol_energy_01_black02",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01_black02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_Engraved01",
+    "class_name": "klwe_pistol_energy_01_engraved01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01_engraved01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_White02",
+    "class_name": "klwe_pistol_energy_01_white02",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01_white02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Pistol_Energy_01_Green01",
+    "class_name": "klwe_pistol_energy_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Gold01",
+    "class_name": "gmni_pistol_ballistic_01_gold01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_gold01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Black02",
+    "class_name": "gmni_pistol_ballistic_01_black02",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_black02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Blue_White01",
+    "class_name": "gmni_pistol_ballistic_01_blue_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_blue_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_White02",
+    "class_name": "gmni_pistol_ballistic_01_white02",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_white02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_White01",
+    "class_name": "gmni_pistol_ballistic_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Green01",
+    "class_name": "gmni_pistol_ballistic_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Pink_Cian01",
+    "class_name": "gmni_pistol_ballistic_01_pink_cian01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_pink_cian01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Tan01",
+    "class_name": "gmni_pistol_ballistic_01_tan01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_tan01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Firerats01",
+    "class_name": "gmni_pistol_ballistic_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Green_Grey01",
+    "class_name": "gmni_pistol_ballistic_01_green_grey01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_green_grey01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Imp01",
+    "class_name": "gmni_pistol_ballistic_01_imp01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_imp01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Cen01",
+    "class_name": "gmni_pistol_ballistic_01_cen01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_cen01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Pistol_Ballistic_01_Red_Black01",
+    "class_name": "gmni_pistol_ballistic_01_red_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01_red_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Pistol_Energy_01_Chromic01",
+    "class_name": "lbco_pistol_energy_01_chromic01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_pistol_energy_01_chromic01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Pistol_Energy_Cen01",
+    "class_name": "lbco_pistol_energy_cen01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_pistol_energy_cen01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Pistol_Energy_01_Sunset01",
+    "class_name": "lbco_pistol_energy_01_sunset01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_pistol_energy_01_sunset01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Pistol_Energy_01_Acid01",
+    "class_name": "lbco_pistol_energy_01_acid01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_pistol_energy_01_acid01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "SASU_Pistol_Toy_01_Ea_Elim",
+    "class_name": "sasu_pistol_toy_01_ea_elim",
+    "filename": "entities/scitem/weapons/fps_weapons/sasu_pistol_toy_01_ea_elim.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "SASU_Pistol_Toy_01_Blue_Yellow01",
+    "class_name": "sasu_pistol_toy_01_blue_yellow01",
+    "filename": "entities/scitem/weapons/fps_weapons/sasu_pistol_toy_01_blue_yellow01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "SASU_Pistol_Toy_01_Blue_Pink01",
+    "class_name": "sasu_pistol_toy_01_blue_pink01",
+    "filename": "entities/scitem/weapons/fps_weapons/sasu_pistol_toy_01_blue_pink01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "SASU_Pistol_Toy_01_Orange_Purple01",
+    "class_name": "sasu_pistol_toy_01_orange_purple01",
+    "filename": "entities/scitem/weapons/fps_weapons/sasu_pistol_toy_01_orange_purple01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Pistol_Ballistic_01_300",
+    "class_name": "behr_pistol_ballistic_01_300",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_pistol_ballistic_01_300.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Pistol_Ballistic_01_Firerats01",
+    "class_name": "behr_pistol_ballistic_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_pistol_ballistic_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Binoculars_01",
+    "class_name": "behr_binoculars_01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_binoculars_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01",
+    "class_name": "grin_multitool_01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_01",
+    "class_name": "crlf_medgun_01",
+    "filename": "entities/scitem/weapons/fps_weapons/crlf_medgun_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "HDGW_Pistol_Ballistic_01_Engraved02",
+    "class_name": "hdgw_pistol_ballistic_01_engraved02",
+    "filename": "entities/scitem/weapons/fps_weapons/hdgw_pistol_ballistic_01_engraved02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "HDGW_Pistol_Ballistic_01_Engraved01",
+    "class_name": "hdgw_pistol_ballistic_01_engraved01",
+    "filename": "entities/scitem/weapons/fps_weapons/hdgw_pistol_ballistic_01_engraved01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01",
+    "class_name": "ksar_smg_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Smg_Energy_01",
+    "class_name": "klwe_smg_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_smg_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01",
+    "class_name": "behr_smg_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01",
+    "class_name": "volt_smg_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01",
+    "class_name": "gmni_smg_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_smg_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Smg_Energy_01",
+    "class_name": "none_smg_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_smg_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Sniper_Energy_01",
+    "class_name": "volt_sniper_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_sniper_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Sniper_Ballistic_01",
+    "class_name": "ksar_sniper_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_sniper_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01",
+    "class_name": "klwe_sniper_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Sniper_Energy_01",
+    "class_name": "lbco_sniper_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_sniper_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Sniper_Ballistic_01",
+    "class_name": "gmni_sniper_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_sniper_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Sniper_Ballistic_01",
+    "class_name": "behr_sniper_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_sniper_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Salvage_Repair_01",
+    "class_name": "grin_salvage_repair_01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_salvage_repair_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KEGR_Fire_Extinguisher_01",
+    "class_name": "kegr_fire_extinguisher_01",
+    "filename": "entities/scitem/weapons/fps_weapons/kegr_fire_extinguisher_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Tractor_01",
+    "class_name": "grin_tractor_01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_tractor_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Cutter_01",
+    "class_name": "grin_cutter_01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_cutter_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Crossbow_Ballistic_01",
+    "class_name": "utfl_crossbow_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/utfl_crossbow_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Glauncher_Ballistic_01",
+    "class_name": "behr_glauncher_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_glauncher_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_02_Civilian",
+    "class_name": "behr_rifle_ballistic_02_civilian",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_02_civilian.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01",
+    "class_name": "klwe_rifle_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Rifle_Multi_01",
+    "class_name": "none_rifle_multi_01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_rifle_multi_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01",
+    "class_name": "gmni_rifle_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01",
+    "class_name": "volt_rifle_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01",
+    "class_name": "behr_rifle_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01",
+    "class_name": "ksar_rifle_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Shotgun_Ballistic_01",
+    "class_name": "behr_shotgun_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_shotgun_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Shotgun_Ballistic_01",
+    "class_name": "gmni_shotgun_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_shotgun_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Shotgun_Ballistic_01",
+    "class_name": "none_shotgun_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_shotgun_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01",
+    "class_name": "ksar_shotgun_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01",
+    "class_name": "volt_shotgun_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Ballistic_01",
+    "class_name": "ksar_shotgun_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_01_Adult",
+    "class_name": "vlk_spewgun_ballistic_01_adult",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_01_adult.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_01_Juvi",
+    "class_name": "vlk_spewgun_ballistic_01_juvi",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_01_juvi.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_Irradiated",
+    "class_name": "vlk_spewgun_ballistic_irradiated",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_irradiated.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_Ice",
+    "class_name": "vlk_spewgun_ballistic_ice",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_ice.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "YORMANDI_Weapon",
+    "class_name": "yormandi_weapon",
+    "filename": "entities/scitem/weapons/fps_weapons/yormandi_weapon.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Lmg_Energy_01",
+    "class_name": "klwe_lmg_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_lmg_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Lmg_Ballistic_01",
+    "class_name": "behr_lmg_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_lmg_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Lmg_Ballistic_01",
+    "class_name": "gmni_lmg_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_lmg_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Lmg_Ballistic_01",
+    "class_name": "none_lmg_ballistic_01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_lmg_ballistic_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Lmg_Energy_01",
+    "class_name": "volt_lmg_energy_01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_lmg_energy_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GATS_Ballisticgatling_Mounted_Barrel_S1",
+    "class_name": "gats_ballisticgatling_mounted_barrel_s1",
+    "filename": "entities/scitem/weapons/weapon_mounted/parts/gats_ballisticgatling_mounted_barrel_s1.xml",
+    "type": "Weapon_mounted",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Psec_Crusader",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_psec_crusader",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_psec_crusader.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Securitynetwork_Yaw180",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Securitynetwork_Weak",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_securitynetwork_weak",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_securitynetwork_weak.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Securitynetwork_Nomissiles",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_securitynetwork_nomissiles",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_securitynetwork_nomissiles.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Ninetails_Factionchangeable",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_ninetails_factionchangeable",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_ninetails_factionchangeable.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Psectoninetails",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_psectoninetails",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_psectoninetails.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Civ_Semilawful",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_civ_semilawful",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_civ_semilawful.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Hos_Outpost",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_hos_outpost",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_hos_outpost.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Aa_Ground_Destructible_Pu_Hos_Distortionscatter",
+    "class_name": "turret_aa_ground_destructible_pu_hos_distortionscatter",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_aa_ground_destructible_pu_hos_distortionscatter.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Melee_01_Red01_Gungame_Rotated",
+    "class_name": "utfl_melee_01_red01_gungame_rotated",
+    "filename": "entities/scitem/weapons/melee/utfl_melee_01_red01_gungame_rotated.xml",
+    "type": "Melee",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S3_03",
+    "class_name": "arma_barrel_comp_s3_03",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s3_03.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S3_02",
+    "class_name": "arma_barrel_comp_s3_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s3_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S3",
+    "class_name": "arma_barrel_comp_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S3_04",
+    "class_name": "arma_barrel_comp_s3_04",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s3_04.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S1_04",
+    "class_name": "arma_barrel_comp_s1_04",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s1_04.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S1",
+    "class_name": "arma_barrel_comp_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S1_02",
+    "class_name": "arma_barrel_comp_s1_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s1_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S1_03",
+    "class_name": "arma_barrel_comp_s1_03",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s1_03.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S2_03",
+    "class_name": "arma_barrel_comp_s2_03",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s2_03.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S2",
+    "class_name": "arma_barrel_comp_s2",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s2.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S2_04",
+    "class_name": "arma_barrel_comp_s2_04",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s2_04.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S2_02",
+    "class_name": "arma_barrel_comp_s2_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s2_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Supp_S1_03",
+    "class_name": "arma_barrel_supp_s1_03",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_supp_s1_03.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Supp_S1",
+    "class_name": "arma_barrel_supp_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_supp_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Supp_S1_02",
+    "class_name": "arma_barrel_supp_s1_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_supp_s1_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Supp_S2",
+    "class_name": "arma_barrel_supp_s2",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_supp_s2.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Supp_S2_03",
+    "class_name": "arma_barrel_supp_s2_03",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_supp_s2_03.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Supp_S2_02",
+    "class_name": "arma_barrel_supp_s2_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_supp_s2_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Supp_S3_02",
+    "class_name": "arma_barrel_supp_s3_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_supp_s3_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Supp_S3",
+    "class_name": "arma_barrel_supp_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_supp_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Supp_S3_03",
+    "class_name": "arma_barrel_supp_s3_03",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_supp_s3_03.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Flhd_S3",
+    "class_name": "arma_barrel_flhd_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_flhd_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Flhd_S2",
+    "class_name": "arma_barrel_flhd_s2",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_flhd_s2.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Flhd_S1",
+    "class_name": "arma_barrel_flhd_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_flhd_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Stab_S2_02",
+    "class_name": "arma_barrel_stab_s2_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_stab_s2_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Stab_S2",
+    "class_name": "arma_barrel_stab_s2",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_stab_s2.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Stab_S3_02",
+    "class_name": "arma_barrel_stab_s3_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_stab_s3_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Stab_S3",
+    "class_name": "arma_barrel_stab_s3",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_stab_s3.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Stab_S1_02",
+    "class_name": "arma_barrel_stab_s1_02",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_stab_s1_02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Stab_S1",
+    "class_name": "arma_barrel_stab_s1",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_stab_s1.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Holo_X2_S1_Lamp",
+    "class_name": "nvtc_optics_holo_x2_s1_lamp",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_holo_x2_s1_lamp.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Holo_X3_S1_Tint01",
+    "class_name": "nvtc_optics_holo_x3_s1_tint01",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_holo_x3_s1_tint01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Holo_X3_S1_Lamp",
+    "class_name": "nvtc_optics_holo_x3_s1_lamp",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_holo_x3_s1_lamp.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Holo_X1_S1_Tint01",
+    "class_name": "nvtc_optics_holo_x1_s1_tint01",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_holo_x1_s1_tint01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Holo_X1_S1_Lamp",
+    "class_name": "nvtc_optics_holo_x1_s1_lamp",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_holo_x1_s1_lamp.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Optics_Holo_X3_S1_Tint01",
+    "class_name": "behr_optics_holo_x3_s1_tint01",
+    "filename": "entities/scitem/weapons/weapon_modifier/behr_optics_holo_x3_s1_tint01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Rdot_X1_S1_Firerats01",
+    "class_name": "nvtc_optics_rdot_x1_s1_firerats01",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_rdot_x1_s1_firerats01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Rdot_X1_S1_Lamp",
+    "class_name": "nvtc_optics_rdot_x1_s1_lamp",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_rdot_x1_s1_lamp.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Optics_Tsco_X4_S2_Firerats01",
+    "class_name": "gmni_optics_tsco_x4_s2_firerats01",
+    "filename": "entities/scitem/weapons/weapon_modifier/gmni_optics_tsco_x4_s2_firerats01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Tsco_X4_S2_Firerats01",
+    "class_name": "nvtc_optics_tsco_x4_s2_firerats01",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_tsco_x4_s2_firerats01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Tsco_X4_S2_Lamp",
+    "class_name": "nvtc_optics_tsco_x4_s2_lamp",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_tsco_x4_s2_lamp.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Optics_Tsco_X8_S3_Store01",
+    "class_name": "volt_optics_tsco_x8_s3_store01",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_optics_tsco_x8_s3_store01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Optics_Tsco_X8_S3_Tint02",
+    "class_name": "volt_optics_tsco_x8_s3_tint02",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_optics_tsco_x8_s3_tint02.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Optics_Tsco_X8_S3_Collector01",
+    "class_name": "volt_optics_tsco_x8_s3_collector01",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_optics_tsco_x8_s3_collector01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Optics_Tsco_X8_S3_Tint03",
+    "class_name": "volt_optics_tsco_x8_s3_tint03",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_optics_tsco_x8_s3_tint03.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Optics_Tsco_X8_S3_Tint01",
+    "class_name": "volt_optics_tsco_x8_s3_tint01",
+    "filename": "entities/scitem/weapons/weapon_modifier/volt_optics_tsco_x8_s3_tint01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Optics_Tsco_X8_S3_Lamp",
+    "class_name": "nvtc_optics_tsco_x8_s3_lamp",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_optics_tsco_x8_s3_lamp.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Optics_Tsco_X8_S3_Firerats01",
+    "class_name": "gmni_optics_tsco_x8_s3_firerats01",
+    "filename": "entities/scitem/weapons/weapon_modifier/gmni_optics_tsco_x8_s3_firerats01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Optics_Tsco_X8_S3_Store01",
+    "class_name": "gmni_optics_tsco_x8_s3_store01",
+    "filename": "entities/scitem/weapons/weapon_modifier/gmni_optics_tsco_x8_s3_store01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Optics_Tsco_X16_S3_Imp01",
+    "class_name": "lbco_optics_tsco_x16_s3_imp01",
+    "filename": "entities/scitem/weapons/weapon_modifier/lbco_optics_tsco_x16_s3_imp01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Optics_Tsco_X16_S3_Sunset01",
+    "class_name": "lbco_optics_tsco_x16_s3_sunset01",
+    "filename": "entities/scitem/weapons/weapon_modifier/lbco_optics_tsco_x16_s3_sunset01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Optics_Tsco_X16_S3_Acid01",
+    "class_name": "lbco_optics_tsco_x16_s3_acid01",
+    "filename": "entities/scitem/weapons/weapon_modifier/lbco_optics_tsco_x16_s3_acid01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Optics_Tsco_X16_S3_Chromic01",
+    "class_name": "lbco_optics_tsco_x16_s3_chromic01",
+    "filename": "entities/scitem/weapons/weapon_modifier/lbco_optics_tsco_x16_s3_chromic01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "NVTC_Ubarrel_Flsh_S1_Firerats01",
+    "class_name": "nvtc_ubarrel_flsh_s1_firerats01",
+    "filename": "entities/scitem/weapons/weapon_modifier/nvtc_ubarrel_flsh_s1_firerats01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Binoculars_01_Tint03",
+    "class_name": "behr_binoculars_01_tint03",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_binoculars_01_tint03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Binoculars_01_Tint02",
+    "class_name": "behr_binoculars_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_binoculars_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Binoculars_01_Tint01",
+    "class_name": "behr_binoculars_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_binoculars_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Binoculars_01_Collector01",
+    "class_name": "behr_binoculars_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_binoculars_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Default_Salvage_Repair",
+    "class_name": "grin_multitool_01_default_salvage_repair",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_default_salvage_repair.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Default_Healing",
+    "class_name": "grin_multitool_01_default_healing",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_default_healing.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Red01",
+    "class_name": "grin_multitool_01_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Default_Mining",
+    "class_name": "grin_multitool_01_default_mining",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_default_mining.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Grey_Yellow01",
+    "class_name": "grin_multitool_01_grey_yellow01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_grey_yellow01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Default_Grapple",
+    "class_name": "grin_multitool_01_default_grapple",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_default_grapple.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Default_Cutter",
+    "class_name": "grin_multitool_01_default_cutter",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_default_cutter.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Brown01",
+    "class_name": "grin_multitool_01_brown01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_brown01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Silver01",
+    "class_name": "grin_multitool_01_silver01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_silver01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Black01",
+    "class_name": "grin_multitool_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Default_Charge_Drain",
+    "class_name": "grin_multitool_01_default_charge_drain",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_default_charge_drain.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Orange01",
+    "class_name": "grin_multitool_01_orange01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_orange01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Ai",
+    "class_name": "grin_multitool_01_ai",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_ai.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Red_Orange01",
+    "class_name": "grin_multitool_01_red_orange01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_red_orange01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Default_Tractorbeam",
+    "class_name": "grin_multitool_01_default_tractorbeam",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_default_tractorbeam.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_White_Blue01",
+    "class_name": "grin_multitool_01_white_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_white_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Reward01",
+    "class_name": "grin_multitool_01_reward01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_reward01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_White01",
+    "class_name": "grin_multitool_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Blue_White01",
+    "class_name": "grin_multitool_01_blue_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_blue_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_01_Yellow01",
+    "class_name": "crlf_medgun_01_yellow01",
+    "filename": "entities/scitem/weapons/fps_weapons/crlf_medgun_01_yellow01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_01_Store01",
+    "class_name": "crlf_medgun_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/crlf_medgun_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_01_Msn_Rwd02",
+    "class_name": "crlf_medgun_01_msn_rwd02",
+    "filename": "entities/scitem/weapons/fps_weapons/crlf_medgun_01_msn_rwd02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_01_Msn_Rwd03",
+    "class_name": "crlf_medgun_01_msn_rwd03",
+    "filename": "entities/scitem/weapons/fps_weapons/crlf_medgun_01_msn_rwd03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_01_Grey01",
+    "class_name": "crlf_medgun_01_grey01",
+    "filename": "entities/scitem/weapons/fps_weapons/crlf_medgun_01_grey01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_01_Purple01",
+    "class_name": "crlf_medgun_01_purple01",
+    "filename": "entities/scitem/weapons/fps_weapons/crlf_medgun_01_purple01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_01_Msn_Rwd01",
+    "class_name": "crlf_medgun_01_msn_rwd01",
+    "filename": "entities/scitem/weapons/fps_weapons/crlf_medgun_01_msn_rwd01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "CRLF_Medgun_01_Red01",
+    "class_name": "crlf_medgun_01_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/crlf_medgun_01_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Cc17a",
+    "class_name": "ksar_smg_energy_01_cc17a",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_cc17a.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Black02",
+    "class_name": "ksar_smg_energy_01_black02",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_black02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Contestedzonereward",
+    "class_name": "ksar_smg_energy_01_contestedzonereward",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_contestedzonereward.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Tan01",
+    "class_name": "ksar_smg_energy_01_tan01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_tan01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Cc17b",
+    "class_name": "ksar_smg_energy_01_cc17b",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_cc17b.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Black01",
+    "class_name": "ksar_smg_energy_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Black_Green01",
+    "class_name": "ksar_smg_energy_01_black_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_black_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Gold01",
+    "class_name": "ksar_smg_energy_01_gold01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_gold01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_White02",
+    "class_name": "ksar_smg_energy_01_white02",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_white02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Red01",
+    "class_name": "ksar_smg_energy_01_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Firerats01",
+    "class_name": "ksar_smg_energy_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Green01",
+    "class_name": "ksar_smg_energy_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Cc17",
+    "class_name": "ksar_smg_energy_01_cc17",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_cc17.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Smg_Energy_01_Blue_Gold",
+    "class_name": "klwe_smg_energy_01_blue_gold",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_smg_energy_01_blue_gold.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_Iae2501",
+    "class_name": "behr_smg_ballistic_01_iae2501",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_iae2501.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_Gold01",
+    "class_name": "behr_smg_ballistic_01_gold01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_gold01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_White02",
+    "class_name": "behr_smg_ballistic_01_white02",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_white02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_White01",
+    "class_name": "behr_smg_ballistic_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_Black01",
+    "class_name": "behr_smg_ballistic_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_Tan01",
+    "class_name": "behr_smg_ballistic_01_tan01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_tan01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_Green01",
+    "class_name": "behr_smg_ballistic_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_Iae2201",
+    "class_name": "behr_smg_ballistic_01_iae2201",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_iae2201.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_Black02",
+    "class_name": "behr_smg_ballistic_01_black02",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_black02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Lumi01",
+    "class_name": "volt_smg_energy_01_lumi01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_lumi01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_White01",
+    "class_name": "volt_smg_energy_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Blue01",
+    "class_name": "volt_smg_energy_01_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Tint01",
+    "class_name": "volt_smg_energy_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Collector03",
+    "class_name": "volt_smg_energy_01_collector03",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_collector03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Store01",
+    "class_name": "volt_smg_energy_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Store03",
+    "class_name": "volt_smg_energy_01_store03",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_store03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Collector01",
+    "class_name": "volt_smg_energy_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Tint03",
+    "class_name": "volt_smg_energy_01_tint03",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_tint03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Red01",
+    "class_name": "volt_smg_energy_01_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Black01",
+    "class_name": "volt_smg_energy_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Uee01",
+    "class_name": "volt_smg_energy_01_uee01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_uee01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Collector02",
+    "class_name": "volt_smg_energy_01_collector02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_collector02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Store02",
+    "class_name": "volt_smg_energy_01_store02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_store02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Tint02",
+    "class_name": "volt_smg_energy_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01_Firerats01",
+    "class_name": "gmni_smg_ballistic_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_smg_ballistic_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01_Grey_Red01",
+    "class_name": "gmni_smg_ballistic_01_grey_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_smg_ballistic_01_grey_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01_Sf01",
+    "class_name": "gmni_smg_ballistic_01_sf01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_smg_ballistic_01_sf01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01_Purple01",
+    "class_name": "gmni_smg_ballistic_01_purple01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_smg_ballistic_01_purple01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01_Blue_White01",
+    "class_name": "gmni_smg_ballistic_01_blue_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_smg_ballistic_01_blue_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01_Green_Grey01",
+    "class_name": "gmni_smg_ballistic_01_green_grey01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_smg_ballistic_01_green_grey01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01_Luminalia",
+    "class_name": "gmni_smg_ballistic_01_luminalia",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_smg_ballistic_01_luminalia.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Smg_Ballistic_01_Contestedzonereward",
+    "class_name": "gmni_smg_ballistic_01_contestedzonereward",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_smg_ballistic_01_contestedzonereward.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Smg_Energy_01_Tint01",
+    "class_name": "none_smg_energy_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_smg_energy_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Sniper_Energy_01_Tint03",
+    "class_name": "volt_sniper_energy_01_tint03",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_sniper_energy_01_tint03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Sniper_Energy_01_Store01",
+    "class_name": "volt_sniper_energy_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_sniper_energy_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Sniper_Energy_01_Tint02",
+    "class_name": "volt_sniper_energy_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_sniper_energy_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Sniper_Energy_01_Tint01",
+    "class_name": "volt_sniper_energy_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_sniper_energy_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Sniper_Energy_01_Collector01",
+    "class_name": "volt_sniper_energy_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_sniper_energy_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Sniper_Ballistic_01_White_Blue_01",
+    "class_name": "ksar_sniper_ballistic_01_white_blue_01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_sniper_ballistic_01_white_blue_01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_Tan01",
+    "class_name": "klwe_sniper_energy_01_tan01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_tan01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_White01",
+    "class_name": "klwe_sniper_energy_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_Gold01",
+    "class_name": "klwe_sniper_energy_01_gold01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_gold01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_Imp01",
+    "class_name": "klwe_sniper_energy_01_imp01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_imp01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_Black01",
+    "class_name": "klwe_sniper_energy_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_Luminalia_Red01",
+    "class_name": "klwe_sniper_energy_01_luminalia_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_luminalia_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_Green01",
+    "class_name": "klwe_sniper_energy_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_White02",
+    "class_name": "klwe_sniper_energy_01_white02",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_white02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_Black02",
+    "class_name": "klwe_sniper_energy_01_black02",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_black02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Sniper_Energy_01_Cen01",
+    "class_name": "klwe_sniper_energy_01_cen01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_sniper_energy_01_cen01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Sniper_Energy_Imp01",
+    "class_name": "lbco_sniper_energy_imp01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_sniper_energy_imp01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Sniper_Energy_01_Chromic01",
+    "class_name": "lbco_sniper_energy_01_chromic01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_sniper_energy_01_chromic01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Sniper_Energy_01_Acid01",
+    "class_name": "lbco_sniper_energy_01_acid01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_sniper_energy_01_acid01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "LBCO_Sniper_Energy_01_Sunset01",
+    "class_name": "lbco_sniper_energy_01_sunset01",
+    "filename": "entities/scitem/weapons/fps_weapons/lbco_sniper_energy_01_sunset01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Sniper_Ballistic_01_Firerats01",
+    "class_name": "gmni_sniper_ballistic_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_sniper_ballistic_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Sniper_Ballistic_01_Imp01",
+    "class_name": "gmni_sniper_ballistic_01_imp01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_sniper_ballistic_01_imp01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Sniper_Ballistic_01_Urban01",
+    "class_name": "gmni_sniper_ballistic_01_urban01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_sniper_ballistic_01_urban01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Sniper_Ballistic_01_Iae2201",
+    "class_name": "gmni_sniper_ballistic_01_iae2201",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_sniper_ballistic_01_iae2201.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Sniper_Ballistic_01_Store01",
+    "class_name": "gmni_sniper_ballistic_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_sniper_ballistic_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Sniper_Ballistic_01_Green_Grey01",
+    "class_name": "gmni_sniper_ballistic_01_green_grey01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_sniper_ballistic_01_green_grey01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Sniper_Ballistic_01_Arctic01",
+    "class_name": "gmni_sniper_ballistic_01_arctic01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_sniper_ballistic_01_arctic01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Sniper_Ballistic_01_Black01",
+    "class_name": "behr_sniper_ballistic_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_sniper_ballistic_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Sniper_Ballistic_01_Store01",
+    "class_name": "behr_sniper_ballistic_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_sniper_ballistic_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Sniper_Ballistic_01_Arctic01",
+    "class_name": "behr_sniper_ballistic_01_arctic01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_sniper_ballistic_01_arctic01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Sniper_Ballistic_01_Tint01",
+    "class_name": "behr_sniper_ballistic_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_sniper_ballistic_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Salvage_Repair_01_Store01",
+    "class_name": "grin_salvage_repair_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_salvage_repair_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KEGR_Fire_Extinguisher_01_Igniter",
+    "class_name": "kegr_fire_extinguisher_01_igniter",
+    "filename": "entities/scitem/weapons/fps_weapons/kegr_fire_extinguisher_01_igniter.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Tractor_01_Store01",
+    "class_name": "grin_tractor_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_tractor_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Tractor_01_Msn_Rwd02",
+    "class_name": "grin_tractor_01_msn_rwd02",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_tractor_01_msn_rwd02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Tractor_01_Msn_Rwd01",
+    "class_name": "grin_tractor_01_msn_rwd01",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_tractor_01_msn_rwd01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Crossbow_Ballistic_01_Tint02",
+    "class_name": "utfl_crossbow_ballistic_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/utfl_crossbow_ballistic_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Crossbow_Ballistic_01_Store01",
+    "class_name": "utfl_crossbow_ballistic_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/utfl_crossbow_ballistic_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Crossbow_Ballistic_01_Tint01",
+    "class_name": "utfl_crossbow_ballistic_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/utfl_crossbow_ballistic_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "UTFL_Crossbow_Ballistic_01_Tint03",
+    "class_name": "utfl_crossbow_ballistic_01_tint03",
+    "filename": "entities/scitem/weapons/fps_weapons/utfl_crossbow_ballistic_01_tint03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Glauncher_Ballistic_01_Shin01",
+    "class_name": "behr_glauncher_ballistic_01_shin01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_glauncher_ballistic_01_shin01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Glauncher_Ballistic_01_Imp01",
+    "class_name": "behr_glauncher_ballistic_01_imp01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_glauncher_ballistic_01_imp01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Glauncher_Ballistic_01_Mat01",
+    "class_name": "behr_glauncher_ballistic_01_mat01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_glauncher_ballistic_01_mat01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Glauncher_Ballistic_01_Black01",
+    "class_name": "behr_glauncher_ballistic_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_glauncher_ballistic_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Glauncher_Ballistic_01_Cen01",
+    "class_name": "behr_glauncher_ballistic_01_cen01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_glauncher_ballistic_01_cen01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_02_Civilian_Digi01",
+    "class_name": "behr_rifle_ballistic_02_civilian_digi01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_02_civilian_digi01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_02_Civilian_Store01",
+    "class_name": "behr_rifle_ballistic_02_civilian_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_02_civilian_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_02_Civilian_Blue01",
+    "class_name": "behr_rifle_ballistic_02_civilian_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_02_civilian_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_02_Civilian_Black01",
+    "class_name": "behr_rifle_ballistic_02_civilian_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_02_civilian_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Sf01",
+    "class_name": "klwe_rifle_energy_01_sf01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_sf01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Tan01",
+    "class_name": "klwe_rifle_energy_01_tan01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_tan01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_White01",
+    "class_name": "klwe_rifle_energy_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Black02",
+    "class_name": "klwe_rifle_energy_01_black02",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_black02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Green01",
+    "class_name": "klwe_rifle_energy_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Black01",
+    "class_name": "klwe_rifle_energy_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_White02",
+    "class_name": "klwe_rifle_energy_01_white02",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_white02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Gold01",
+    "class_name": "klwe_rifle_energy_01_gold01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_gold01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Iae2201",
+    "class_name": "klwe_rifle_energy_01_iae2201",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_iae2201.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_Store01",
+    "class_name": "klwe_rifle_energy_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Rifle_Multi_01_Tint03",
+    "class_name": "none_rifle_multi_01_tint03",
+    "filename": "entities/scitem/weapons/fps_weapons/none_rifle_multi_01_tint03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Rifle_Multi_01_Collector01",
+    "class_name": "none_rifle_multi_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_rifle_multi_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Rifle_Multi_01_Tint01",
+    "class_name": "none_rifle_multi_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_rifle_multi_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Rifle_Multi_01_Store01",
+    "class_name": "none_rifle_multi_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_rifle_multi_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Rifle_Multi_01_Tint02",
+    "class_name": "none_rifle_multi_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/none_rifle_multi_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Yellow_Blue01",
+    "class_name": "gmni_rifle_ballistic_01_yellow_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01_yellow_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Grey_Red01",
+    "class_name": "gmni_rifle_ballistic_01_grey_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01_grey_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Firerats01",
+    "class_name": "gmni_rifle_ballistic_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Iae2023",
+    "class_name": "gmni_rifle_ballistic_01_iae2023",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01_iae2023.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Firerats02",
+    "class_name": "gmni_rifle_ballistic_01_firerats02",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01_firerats02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Mr01",
+    "class_name": "gmni_rifle_ballistic_01_mr01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01_mr01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Rifle_Ballistic_01_Collector01",
+    "class_name": "gmni_rifle_ballistic_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_rifle_ballistic_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Collector03",
+    "class_name": "volt_rifle_energy_01_collector03",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_collector03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Red01",
+    "class_name": "volt_rifle_energy_01_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Black01",
+    "class_name": "volt_rifle_energy_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Black_Gold01",
+    "class_name": "volt_rifle_energy_01_black_gold01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_black_gold01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Uee01",
+    "class_name": "volt_rifle_energy_01_uee01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_uee01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Collector01",
+    "class_name": "volt_rifle_energy_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Collector04",
+    "class_name": "volt_rifle_energy_01_collector04",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_collector04.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Blue01",
+    "class_name": "volt_rifle_energy_01_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Tint01",
+    "class_name": "volt_rifle_energy_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Lumi01",
+    "class_name": "volt_rifle_energy_01_lumi01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_lumi01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_White01",
+    "class_name": "volt_rifle_energy_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Camo01",
+    "class_name": "volt_rifle_energy_01_camo01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_camo01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Tint02",
+    "class_name": "volt_rifle_energy_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Rifle_Energy_01_Collector02",
+    "class_name": "volt_rifle_energy_01_collector02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_rifle_energy_01_collector02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01_Black02",
+    "class_name": "behr_rifle_ballistic_01_black02",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_01_black02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01_Store01",
+    "class_name": "behr_rifle_ballistic_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01_Tint01",
+    "class_name": "behr_rifle_ballistic_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01_Contestedzonereward",
+    "class_name": "behr_rifle_ballistic_01_contestedzonereward",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_01_contestedzonereward.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01_Tan01",
+    "class_name": "behr_rifle_ballistic_01_tan01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_01_tan01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01_Green01",
+    "class_name": "behr_rifle_ballistic_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01_White02",
+    "class_name": "behr_rifle_ballistic_01_white02",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_01_white02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Red01",
+    "class_name": "ksar_rifle_energy_01_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Tow",
+    "class_name": "ksar_rifle_energy_01_tow",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_tow.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Red_Green01",
+    "class_name": "ksar_rifle_energy_01_red_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_red_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Pink_Red01",
+    "class_name": "ksar_rifle_energy_01_pink_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_pink_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Firerats01",
+    "class_name": "ksar_rifle_energy_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Store01",
+    "class_name": "ksar_rifle_energy_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Cian_Black01",
+    "class_name": "ksar_rifle_energy_01_cian_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_cian_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Iae2023",
+    "class_name": "ksar_rifle_energy_01_iae2023",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_iae2023.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Blue_Gold",
+    "class_name": "ksar_rifle_energy_01_blue_gold",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_blue_gold.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Shotgun_Ballistic_01_Tint01",
+    "class_name": "behr_shotgun_ballistic_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_shotgun_ballistic_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Shotgun_Ballistic_01_Mr01",
+    "class_name": "behr_shotgun_ballistic_01_mr01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_shotgun_ballistic_01_mr01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_Reference",
+    "class_name": "vlk_spewgun_ballistic_reference",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_reference.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Shotgun_Ballistic_01_Blue_White01",
+    "class_name": "behr_shotgun_ballistic_01_blue_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_shotgun_ballistic_01_blue_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Shotgun_Ballistic_01_Reward01",
+    "class_name": "gmni_shotgun_ballistic_01_reward01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_shotgun_ballistic_01_reward01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Shotgun_Ballistic_01_Red_Black01",
+    "class_name": "gmni_shotgun_ballistic_01_red_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_shotgun_ballistic_01_red_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Shotgun_Ballistic_01_Pink_Red01",
+    "class_name": "gmni_shotgun_ballistic_01_pink_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_shotgun_ballistic_01_pink_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Shotgun_Ballistic_01_Firerats01",
+    "class_name": "gmni_shotgun_ballistic_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_shotgun_ballistic_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Shotgun_Ballistic_01_Tint01",
+    "class_name": "none_shotgun_ballistic_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_shotgun_ballistic_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Shotgun_Ballistic_01_Green01",
+    "class_name": "none_shotgun_ballistic_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_shotgun_ballistic_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Gold01",
+    "class_name": "ksar_shotgun_energy_01_gold01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_gold01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Cen01",
+    "class_name": "ksar_shotgun_energy_01_cen01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_cen01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Blue01",
+    "class_name": "ksar_shotgun_energy_01_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Purple01",
+    "class_name": "ksar_shotgun_energy_01_purple01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_purple01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Black02",
+    "class_name": "ksar_shotgun_energy_01_black02",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_black02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Tan01",
+    "class_name": "ksar_shotgun_energy_01_tan01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_tan01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Imp01",
+    "class_name": "ksar_shotgun_energy_01_imp01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_imp01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Black_Purple01",
+    "class_name": "ksar_shotgun_energy_01_black_purple01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_black_purple01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Green01",
+    "class_name": "ksar_shotgun_energy_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_White02",
+    "class_name": "ksar_shotgun_energy_01_white02",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_white02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Red01",
+    "class_name": "ksar_shotgun_energy_01_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Energy_01_Black01",
+    "class_name": "ksar_shotgun_energy_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_energy_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Collector01",
+    "class_name": "volt_shotgun_energy_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_White01",
+    "class_name": "volt_shotgun_energy_01_white01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_white01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Tint03",
+    "class_name": "volt_shotgun_energy_01_tint03",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_tint03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Store02",
+    "class_name": "volt_shotgun_energy_01_store02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_store02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Tint01",
+    "class_name": "volt_shotgun_energy_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Red01",
+    "class_name": "volt_shotgun_energy_01_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Store01",
+    "class_name": "volt_shotgun_energy_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Blue01",
+    "class_name": "volt_shotgun_energy_01_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Tint02",
+    "class_name": "volt_shotgun_energy_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Shotgun_Energy_01_Black01",
+    "class_name": "volt_shotgun_energy_01_black01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_shotgun_energy_01_black01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Ballistic_01_Firerats01",
+    "class_name": "ksar_shotgun_ballistic_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_ballistic_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Ballistic_01_Luminalia_Blue01",
+    "class_name": "ksar_shotgun_ballistic_01_luminalia_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_ballistic_01_luminalia_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Ballistic_01_Green01",
+    "class_name": "ksar_shotgun_ballistic_01_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_ballistic_01_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Shotgun_Ballistic_01_Iae2201",
+    "class_name": "ksar_shotgun_ballistic_01_iae2201",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_shotgun_ballistic_01_iae2201.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_Irradiated_Adult",
+    "class_name": "vlk_spewgun_ballistic_irradiated_adult",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_irradiated_adult.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_Irradiated_Juvi",
+    "class_name": "vlk_spewgun_ballistic_irradiated_juvi",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_irradiated_juvi.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_Irradiated_Apex",
+    "class_name": "vlk_spewgun_ballistic_irradiated_apex",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_irradiated_apex.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_Ice_Juvenile",
+    "class_name": "vlk_spewgun_ballistic_ice_juvenile",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_ice_juvenile.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VLK_Spewgun_Ballistic_Ice_Adult",
+    "class_name": "vlk_spewgun_ballistic_ice_adult",
+    "filename": "entities/scitem/weapons/fps_weapons/dev/vlk_spewgun_ballistic_ice_adult.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Lmg_Energy_01_Iae2201",
+    "class_name": "klwe_lmg_energy_01_iae2201",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_lmg_energy_01_iae2201.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Lmg_Energy_01_Mr01",
+    "class_name": "klwe_lmg_energy_01_mr01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_lmg_energy_01_mr01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Lmg_Energy_01_Purple_Blue01",
+    "class_name": "klwe_lmg_energy_01_purple_blue01",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_lmg_energy_01_purple_blue01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Lmg_Ballistic_01_Luminalia_Green01",
+    "class_name": "behr_lmg_ballistic_01_luminalia_green01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_lmg_ballistic_01_luminalia_green01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Lmg_Ballistic_01_Xenothreat01",
+    "class_name": "behr_lmg_ballistic_01_xenothreat01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_lmg_ballistic_01_xenothreat01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Lmg_Ballistic_01_Yellow_Grey01",
+    "class_name": "behr_lmg_ballistic_01_yellow_grey01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_lmg_ballistic_01_yellow_grey01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Lmg_Ballistic_01_Tint01",
+    "class_name": "behr_lmg_ballistic_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_lmg_ballistic_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Lmg_Ballistic_01_Green_Red01",
+    "class_name": "gmni_lmg_ballistic_01_green_red01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_lmg_ballistic_01_green_red01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Lmg_Ballistic_01_Collector01",
+    "class_name": "gmni_lmg_ballistic_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_lmg_ballistic_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Lmg_Ballistic_01_Firerats01",
+    "class_name": "gmni_lmg_ballistic_01_firerats01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_lmg_ballistic_01_firerats01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Lmg_Ballistic_01_Purple01",
+    "class_name": "gmni_lmg_ballistic_01_purple01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_lmg_ballistic_01_purple01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Lmg_Ballistic_01_Blue_Gold",
+    "class_name": "gmni_lmg_ballistic_01_blue_gold",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_lmg_ballistic_01_blue_gold.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GMNI_Lmg_Ballistic_01_Store01",
+    "class_name": "gmni_lmg_ballistic_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/gmni_lmg_ballistic_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Lmg_Ballistic_01_Tint01",
+    "class_name": "none_lmg_ballistic_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_lmg_ballistic_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Lmg_Ballistic_01_Tint04",
+    "class_name": "none_lmg_ballistic_01_tint04",
+    "filename": "entities/scitem/weapons/fps_weapons/none_lmg_ballistic_01_tint04.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Lmg_Ballistic_01_Tint05",
+    "class_name": "none_lmg_ballistic_01_tint05",
+    "filename": "entities/scitem/weapons/fps_weapons/none_lmg_ballistic_01_tint05.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Lmg_Ballistic_01_Tint02",
+    "class_name": "none_lmg_ballistic_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/none_lmg_ballistic_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Lmg_Ballistic_01_Store01",
+    "class_name": "none_lmg_ballistic_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_lmg_ballistic_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Lmg_Ballistic_01_Tint03",
+    "class_name": "none_lmg_ballistic_01_tint03",
+    "filename": "entities/scitem/weapons/fps_weapons/none_lmg_ballistic_01_tint03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "NONE_Lmg_Ballistic_01_Collector01",
+    "class_name": "none_lmg_ballistic_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/none_lmg_ballistic_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Lmg_Energy_01_Tint01",
+    "class_name": "volt_lmg_energy_01_tint01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_lmg_energy_01_tint01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Lmg_Energy_01_Tint03",
+    "class_name": "volt_lmg_energy_01_tint03",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_lmg_energy_01_tint03.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Lmg_Energy_01_Tint02",
+    "class_name": "volt_lmg_energy_01_tint02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_lmg_energy_01_tint02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Lmg_Energy_01_Store01",
+    "class_name": "volt_lmg_energy_01_store01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_lmg_energy_01_store01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Lmg_Energy_01_Collector02",
+    "class_name": "volt_lmg_energy_01_collector02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_lmg_energy_01_collector02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Lmg_Energy_01_Store02",
+    "class_name": "volt_lmg_energy_01_store02",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_lmg_energy_01_store02.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Lmg_Energy_01_Collector01",
+    "class_name": "volt_lmg_energy_01_collector01",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_lmg_energy_01_collector01.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GATS_Ballisticgatling_Mounted_Barrel_S1_Fakehologram",
+    "class_name": "gats_ballisticgatling_mounted_barrel_s1_fakehologram",
+    "filename": "entities/scitem/weapons/weapon_mounted/parts/gats_ballisticgatling_mounted_barrel_s1_fakehologram.xml",
+    "type": "Weapon_mounted",
+    "source": "dcb"
+  },
+  {
+    "name": "GATS_Ballisticgatling_Mounted_S1",
+    "class_name": "gats_ballisticgatling_mounted_s1",
+    "filename": "entities/scitem/weapons/weapon_mounted/gats_ballisticgatling_mounted_s1.xml",
+    "type": "Weapon_mounted",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Psectoninetails_Crusader",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_psectoninetails_crusader",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_psectoninetails_crusader.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Securitynetwork_Yaw180_Left",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180_left",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180_left.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Securitynetwork_Yaw180_Right",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180_right",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180_right.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Securitynetwork_Yaw180_Nomissiles",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180_nomissiles",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180_nomissiles.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Aa_Ground_Destructible_Pu_Psectoninetails_Distortionscatter",
+    "class_name": "turret_aa_ground_destructible_pu_psectoninetails_distortionscatter",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_aa_ground_destructible_pu_psectoninetails_distortionscatter.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Automated_Kbar_Aa_Ground_Destructible_Pu_Civ_Semilawful_Rn",
+    "class_name": "turret_automated_kbar_aa_ground_destructible_pu_civ_semilawful_rn",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_automated_kbar_aa_ground_destructible_pu_civ_semilawful_rn.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S1_Contestedzonereward",
+    "class_name": "arma_barrel_comp_s1_contestedzonereward",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s1_contestedzonereward.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S2_Contestedzonereward",
+    "class_name": "arma_barrel_comp_s2_contestedzonereward",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s2_contestedzonereward.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Comp_S2_Firerats01",
+    "class_name": "arma_barrel_comp_s2_firerats01",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_comp_s2_firerats01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Stab_S2_Contestedzonereward",
+    "class_name": "arma_barrel_stab_s2_contestedzonereward",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_stab_s2_contestedzonereward.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "ARMA_Barrel_Stab_S1_Firerats01",
+    "class_name": "arma_barrel_stab_s1_firerats01",
+    "filename": "entities/scitem/weapons/weapon_modifier/arma_barrel_stab_s1_firerats01.xml",
+    "type": "Weapon_modifier",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Default_Cutter_Ai",
+    "class_name": "grin_multitool_01_default_cutter_ai",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_default_cutter_ai.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GRIN_Multitool_01_Default_Tractorbeam_Maelstromtest",
+    "class_name": "grin_multitool_01_default_tractorbeam_maelstromtest",
+    "filename": "entities/scitem/weapons/fps_weapons/grin_multitool_01_default_tractorbeam_maelstromtest.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Smg_Energy_01_Black02_Tow",
+    "class_name": "ksar_smg_energy_01_black02_tow",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_smg_energy_01_black02_tow.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Smg_Ballistic_01_White02_Tow",
+    "class_name": "behr_smg_ballistic_01_white02_tow",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_smg_ballistic_01_white02_tow.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Tint01_Optic_001",
+    "class_name": "volt_smg_energy_01_tint01_optic_001",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_tint01_optic_001.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Tint03_Optic_001",
+    "class_name": "volt_smg_energy_01_tint03_optic_001",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_tint03_optic_001.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "VOLT_Smg_Energy_01_Tint02_Optic_001",
+    "class_name": "volt_smg_energy_01_tint02_optic_001",
+    "filename": "entities/scitem/weapons/fps_weapons/volt_smg_energy_01_tint02_optic_001.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KLWE_Rifle_Energy_01_White02_Tow",
+    "class_name": "klwe_rifle_energy_01_white02_tow",
+    "filename": "entities/scitem/weapons/fps_weapons/klwe_rifle_energy_01_white02_tow.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "BEHR_Rifle_Ballistic_01_White02_Tow",
+    "class_name": "behr_rifle_ballistic_01_white02_tow",
+    "filename": "entities/scitem/weapons/fps_weapons/behr_rifle_ballistic_01_white02_tow.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "KSAR_Rifle_Energy_01_Blue_Gold_Contestedzonereward",
+    "class_name": "ksar_rifle_energy_01_blue_gold_contestedzonereward",
+    "filename": "entities/scitem/weapons/fps_weapons/ksar_rifle_energy_01_blue_gold_contestedzonereward.xml",
+    "type": "Fps_weapons",
+    "source": "dcb"
+  },
+  {
+    "name": "GATS_Ballisticgatling_Mounted_S1_Drak_Cutlass_Steel",
+    "class_name": "gats_ballisticgatling_mounted_s1_drak_cutlass_steel",
+    "filename": "entities/scitem/weapons/weapon_mounted/gats_ballisticgatling_mounted_s1_drak_cutlass_steel.xml",
+    "type": "Weapon_mounted",
+    "source": "dcb"
+  },
+  {
+    "name": "GATS_Ballisticgatling_Mounted_S1_Fps_Balance",
+    "class_name": "gats_ballisticgatling_mounted_s1_fps_balance",
+    "filename": "entities/scitem/weapons/weapon_mounted/gats_ballisticgatling_mounted_s1_fps_balance.xml",
+    "type": "Weapon_mounted",
+    "source": "dcb"
+  },
+  {
+    "name": "GATS_Ballisticgatling_Mounted_S1_Fakehologram",
+    "class_name": "gats_ballisticgatling_mounted_s1_fakehologram",
+    "filename": "entities/scitem/weapons/weapon_mounted/gats_ballisticgatling_mounted_s1_fakehologram.xml",
+    "type": "Weapon_mounted",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Pu_Psec_Yaw180_Left_Nomissiles",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_pu_psec_yaw180_left_nomissiles",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_pu_psec_yaw180_left_nomissiles.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  },
+  {
+    "name": "TURRET_Unmanned_Behr_S10_Ground_Destructible_Securitynetwork_Yaw180_Right_Nomissiles",
+    "class_name": "turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180_right_nomissiles",
+    "filename": "entities/scitem/weapons/turret_unmanned/turret_unmanned_behr_s10_ground_destructible_securitynetwork_yaw180_right_nomissiles.xml",
+    "type": "Turret_unmanned",
+    "source": "dcb"
+  }
+]

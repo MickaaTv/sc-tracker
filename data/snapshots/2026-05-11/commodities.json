@@ -1,0 +1,674 @@
+[
+  {
+    "name": "DOLIVINE",
+    "class_name": "dolivine",
+    "filename": "entities/commodities/minerals/dolivine.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "HEPHAESTANITE",
+    "class_name": "hephaestanite",
+    "filename": "entities/commodities/minerals/hephaestanite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Taranite",
+    "class_name": "raw_taranite",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_taranite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "TARANITE",
+    "class_name": "taranite",
+    "filename": "entities/commodities/minerals/taranite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Diamond",
+    "class_name": "raw_diamond",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_diamond.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "CORUNDUM",
+    "class_name": "corundum",
+    "filename": "entities/commodities/minerals/corundum.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Corundum",
+    "class_name": "raw_corundum",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_corundum.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "QUANTANIUM",
+    "class_name": "quantanium",
+    "filename": "entities/commodities/minerals/quantanium.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "BERYL",
+    "class_name": "beryl",
+    "filename": "entities/commodities/minerals/beryl.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "QUARTZ",
+    "class_name": "quartz",
+    "filename": "entities/commodities/minerals/quartz.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "HADANITE",
+    "class_name": "hadanite",
+    "filename": "entities/commodities/minerals/hadanite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Quantainium",
+    "class_name": "raw_quantainium",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_quantainium.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "BEXALITE",
+    "class_name": "bexalite",
+    "filename": "entities/commodities/minerals/bexalite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "LARANITE",
+    "class_name": "laranite",
+    "filename": "entities/commodities/minerals/laranite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "DIAMOND",
+    "class_name": "diamond",
+    "filename": "entities/commodities/minerals/diamond.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Beryl",
+    "class_name": "raw_beryl",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_beryl.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Quartz",
+    "class_name": "raw_quartz",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_quartz.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Hephaestanite",
+    "class_name": "raw_hephaestanite",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_hephaestanite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "APHORITE",
+    "class_name": "aphorite",
+    "filename": "entities/commodities/minerals/aphorite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Bexalite",
+    "class_name": "raw_bexalite",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_bexalite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "RAW_Laranite",
+    "class_name": "raw_laranite",
+    "filename": "entities/commodities/minerals/unrefinedminerals/raw_laranite.xml",
+    "type": "Minerals",
+    "source": "dcb"
+  },
+  {
+    "name": "POTASSIUM",
+    "class_name": "potassium",
+    "filename": "entities/commodities/metals/potassium.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "COBALT",
+    "class_name": "cobalt",
+    "filename": "entities/commodities/metals/cobalt.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "COPPER",
+    "class_name": "copper",
+    "filename": "entities/commodities/metals/copper.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "ALUMINUM_Ore",
+    "class_name": "aluminum_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/aluminum_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "GOLD_Ore",
+    "class_name": "gold_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/gold_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "AGRICIUM",
+    "class_name": "agricium",
+    "filename": "entities/commodities/metals/agricium.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "GOLD",
+    "class_name": "gold",
+    "filename": "entities/commodities/metals/gold.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "BORASE",
+    "class_name": "borase",
+    "filename": "entities/commodities/metals/borase.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "TITANIUM",
+    "class_name": "titanium",
+    "filename": "entities/commodities/metals/titanium.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "TUNGSTEN",
+    "class_name": "tungsten",
+    "filename": "entities/commodities/metals/tungsten.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "BORASE_Ore",
+    "class_name": "borase_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/borase_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "MERCURY",
+    "class_name": "mercury",
+    "filename": "entities/commodities/metals/mercury.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "ALUMINUM",
+    "class_name": "aluminum",
+    "filename": "entities/commodities/metals/aluminum.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "COPPER_Ore",
+    "class_name": "copper_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/copper_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "TITANIUM_Ore",
+    "class_name": "titanium_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/titanium_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "AGRICIUM_Ore",
+    "class_name": "agricium_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/agricium_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "TUNGSTEN_Ore",
+    "class_name": "tungsten_ore",
+    "filename": "entities/commodities/metals/unrefinedmetals/tungsten_ore.xml",
+    "type": "Metals",
+    "source": "dcb"
+  },
+  {
+    "name": "PARTIULLIUM",
+    "class_name": "partiullium",
+    "filename": "entities/commodities/gas/partiullium.xml",
+    "type": "Gas",
+    "source": "dcb"
+  },
+  {
+    "name": "AMMONIA",
+    "class_name": "ammonia",
+    "filename": "entities/commodities/gas/ammonia.xml",
+    "type": "Gas",
+    "source": "dcb"
+  },
+  {
+    "name": "NITROGEN",
+    "class_name": "nitrogen",
+    "filename": "entities/commodities/gas/nitrogen.xml",
+    "type": "Gas",
+    "source": "dcb"
+  },
+  {
+    "name": "HELIUM",
+    "class_name": "helium",
+    "filename": "entities/commodities/gas/helium.xml",
+    "type": "Gas",
+    "source": "dcb"
+  },
+  {
+    "name": "ARGON",
+    "class_name": "argon",
+    "filename": "entities/commodities/gas/argon.xml",
+    "type": "Gas",
+    "source": "dcb"
+  },
+  {
+    "name": "TRITIUM",
+    "class_name": "tritium",
+    "filename": "entities/commodities/gas/tritium.xml",
+    "type": "Gas",
+    "source": "dcb"
+  },
+  {
+    "name": "HYDROGEN",
+    "class_name": "hydrogen",
+    "filename": "entities/commodities/gas/hydrogen.xml",
+    "type": "Gas",
+    "source": "dcb"
+  },
+  {
+    "name": "ATLASIUM",
+    "class_name": "atlasium",
+    "filename": "entities/commodities/alloys/atlasium.xml",
+    "type": "Alloys",
+    "source": "dcb"
+  },
+  {
+    "name": "STEEL",
+    "class_name": "steel",
+    "filename": "entities/commodities/alloys/steel.xml",
+    "type": "Alloys",
+    "source": "dcb"
+  },
+  {
+    "name": "DYMANTIUM",
+    "class_name": "dymantium",
+    "filename": "entities/commodities/alloys/dymantium.xml",
+    "type": "Alloys",
+    "source": "dcb"
+  },
+  {
+    "name": "XAPYEN",
+    "class_name": "xapyen",
+    "filename": "entities/commodities/alloys/xapyen.xml",
+    "type": "Alloys",
+    "source": "dcb"
+  },
+  {
+    "name": "IODINE",
+    "class_name": "iodine",
+    "filename": "entities/commodities/halogens/iodine.xml",
+    "type": "Halogens",
+    "source": "dcb"
+  },
+  {
+    "name": "CHLORINE",
+    "class_name": "chlorine",
+    "filename": "entities/commodities/halogens/chlorine.xml",
+    "type": "Halogens",
+    "source": "dcb"
+  },
+  {
+    "name": "FLUORINE",
+    "class_name": "fluorine",
+    "filename": "entities/commodities/halogens/fluorine.xml",
+    "type": "Halogens",
+    "source": "dcb"
+  },
+  {
+    "name": "ASTATINE",
+    "class_name": "astatine",
+    "filename": "entities/commodities/halogens/astatine.xml",
+    "type": "Halogens",
+    "source": "dcb"
+  },
+  {
+    "name": "INERT_Materials",
+    "class_name": "inert_materials",
+    "filename": "entities/commodities/mixedmining/inert_materials.xml",
+    "type": "Mixedmining",
+    "source": "dcb"
+  },
+  {
+    "name": "MIXEDMINING",
+    "class_name": "mixedmining",
+    "filename": "entities/commodities/mixedmining/mixedmining.xml",
+    "type": "Mixedmining",
+    "source": "dcb"
+  },
+  {
+    "name": "SPIRAL",
+    "class_name": "spiral",
+    "filename": "entities/commodities/natural/spiral.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "SUNSETBERRY",
+    "class_name": "sunsetberry",
+    "filename": "entities/commodities/natural/sunsetberry.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "JUMPINGLIME",
+    "class_name": "jumpinglime",
+    "filename": "entities/commodities/natural/jumpinglime.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "REVENANTPOD",
+    "class_name": "revenantpod",
+    "filename": "entities/commodities/natural/revenantpod.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "BLUEBILVA",
+    "class_name": "bluebilva",
+    "filename": "entities/commodities/natural/bluebilva.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "DEGNOUSROOT",
+    "class_name": "degnousroot",
+    "filename": "entities/commodities/natural/degnousroot.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "PITAMBU",
+    "class_name": "pitambu",
+    "filename": "entities/commodities/natural/pitambu.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "GOLDENMEDMON",
+    "class_name": "goldenmedmon",
+    "filename": "entities/commodities/natural/goldenmedmon.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "DECARIPOD",
+    "class_name": "decaripod",
+    "filename": "entities/commodities/natural/decaripod.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "HEARTOFTHEWOODS",
+    "class_name": "heartofthewoods",
+    "filename": "entities/commodities/natural/heartofthewoods.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "OZA",
+    "class_name": "oza",
+    "filename": "entities/commodities/natural/oza.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "FOTIASCRUB",
+    "class_name": "fotiascrub",
+    "filename": "entities/commodities/natural/fotiascrub.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "PROTA",
+    "class_name": "prota",
+    "filename": "entities/commodities/natural/prota.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "PINGALA",
+    "class_name": "pingala",
+    "filename": "entities/commodities/natural/pingala.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "CARBONSILK",
+    "class_name": "carbonsilk",
+    "filename": "entities/commodities/natural/carbonsilk.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "AMIOSHIPLAGUE",
+    "class_name": "amioshiplague",
+    "filename": "entities/commodities/natural/amioshiplague.xml",
+    "type": "Natural",
+    "source": "dcb"
+  },
+  {
+    "name": "SILNEX",
+    "class_name": "silnex",
+    "filename": "entities/commodities/manmade/silnex.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "DYNAFLEX",
+    "class_name": "dynaflex",
+    "filename": "entities/commodities/manmade/dynaflex.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "SARILUS",
+    "class_name": "sarilus",
+    "filename": "entities/commodities/manmade/sarilus.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "LASTAPRENE",
+    "class_name": "lastaprene",
+    "filename": "entities/commodities/manmade/lastaprene.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "LYCARA",
+    "class_name": "lycara",
+    "filename": "entities/commodities/manmade/lycara.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "CADMIUMALLINIDE",
+    "class_name": "cadmiumallinide",
+    "filename": "entities/commodities/manmade/cadmiumallinide.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "ELESPO",
+    "class_name": "elespo",
+    "filename": "entities/commodities/manmade/elespo.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "OMNAPOXY",
+    "class_name": "omnapoxy",
+    "filename": "entities/commodities/manmade/omnapoxy.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "DIAMONDLAMINATE",
+    "class_name": "diamondlaminate",
+    "filename": "entities/commodities/manmade/diamondlaminate.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "NEOGRAPH",
+    "class_name": "neograph",
+    "filename": "entities/commodities/manmade/neograph.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "THERMALFOAM",
+    "class_name": "thermalfoam",
+    "filename": "entities/commodities/manmade/thermalfoam.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "BIOPLASTIC",
+    "class_name": "bioplastic",
+    "filename": "entities/commodities/manmade/bioplastic.xml",
+    "type": "Manmade",
+    "source": "dcb"
+  },
+  {
+    "name": "HLX99HYPERPROCESSORS",
+    "class_name": "hlx99hyperprocessors",
+    "filename": "entities/commodities/consumergoods/hlx99hyperprocessors.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "PROCYON_Canister_Quantum",
+    "class_name": "procyon_canister_quantum",
+    "filename": "entities/commodities/consumergoods/procyon_canister_quantum.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "PROCYON_Canister_Time",
+    "class_name": "procyon_canister_time",
+    "filename": "entities/commodities/consumergoods/procyon_canister_time.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "CONSTRUCTIONMATERIALS",
+    "class_name": "constructionmaterials",
+    "filename": "entities/commodities/consumergoods/constructionmaterials.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "SOUVENIRS",
+    "class_name": "souvenirs",
+    "filename": "entities/commodities/consumergoods/souvenirs.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "SPECIAL_Holidaybox",
+    "class_name": "special_holidaybox",
+    "filename": "entities/commodities/consumergoods/special_holidaybox.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "OSOIANHIDES",
+    "class_name": "osoianhides",
+    "filename": "entities/commodities/consumergoods/osoianhides.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "REDFINENERGYMODULATOR",
+    "class_name": "redfinenergymodulator",
+    "filename": "entities/commodities/consumergoods/redfinenergymodulator.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "PROCYON_Canister_Damage",
+    "class_name": "procyon_canister_damage",
+    "filename": "entities/commodities/consumergoods/procyon_canister_damage.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "PARTYFAVORS",
+    "class_name": "partyfavors",
+    "filename": "entities/commodities/consumergoods/partyfavors.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "SPECIAL_Holidayletter",
+    "class_name": "special_holidayletter",
+    "filename": "entities/commodities/consumergoods/special_holidayletter.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "ELECTRONICSEQUIPMENT",
+    "class_name": "electronicsequipment",
+    "filename": "entities/commodities/consumergoods/electronicsequipment.xml",
+    "type": "Consumergoods",
+    "source": "dcb"
+  },
+  {
+    "name": "WASTE",
+    "class_name": "waste",
+    "filename": "entities/commodities/waste/waste.xml",
+    "type": "Waste",
+    "source": "dcb"
+  }
+]

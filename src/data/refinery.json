@@ -1,0 +1,3011 @@
+{
+  "_note": "SC 4.x — Stanton + Pyro. Tiers basés sur les rockcompositionpresets du DCB (legendary/epic/rare/uncommon/common). Locations = emplacements approximatifs issus de données communautaires. Riccite/Lindinium/Ouratite/Stileron/Savrilium existent dans le DCB mais sans commodity entity dans cette version — locations à confirmer in-game.",
+  "methods": [
+    {
+      "id": "DINYX",
+      "name": "DINYX Solventation",
+      "yield_pct": 12,
+      "cost_pct": 30,
+      "time_pct": 0,
+      "note": "Meilleur équilibre rendement/coût"
+    },
+    {
+      "id": "FERRON",
+      "name": "Ferron Exchange",
+      "yield_pct": 22,
+      "cost_pct": 50,
+      "time_pct": 30,
+      "note": "Rendement maximal, très coûteux"
+    },
+    {
+      "id": "XCRCHEM",
+      "name": "Xcr Reaction",
+      "yield_pct": 15,
+      "cost_pct": 35,
+      "time_pct": 20,
+      "note": "Bon rendement, coût modéré"
+    },
+    {
+      "id": "POLLUX",
+      "name": "Pollux Diffusion",
+      "yield_pct": 18,
+      "cost_pct": 40,
+      "time_pct": 60,
+      "note": "Haut rendement mais très lent"
+    },
+    {
+      "id": "CORETECH",
+      "name": "CORETECH Tectonic",
+      "yield_pct": 6,
+      "cost_pct": 10,
+      "time_pct": 0,
+      "note": "Option économique standard"
+    },
+    {
+      "id": "THERMOFORM",
+      "name": "Thermoform Recipe",
+      "yield_pct": 4,
+      "cost_pct": 0,
+      "time_pct": -15,
+      "note": "Rapide, neutre sur le coût"
+    },
+    {
+      "id": "ELECTRO",
+      "name": "Electrostarolysis",
+      "yield_pct": -4,
+      "cost_pct": -15,
+      "time_pct": -30,
+      "note": "Rapide mais moins rentable"
+    },
+    {
+      "id": "PYRO",
+      "name": "Pyrometric Crystallization",
+      "yield_pct": -20,
+      "cost_pct": -35,
+      "time_pct": 75,
+      "note": "Pas cher, lent, faible rendement"
+    }
+  ],
+  "ore_pairs": {
+    "ship": [
+      {
+        "raw": "raw_quantainium",
+        "refined": "quantanium",
+        "tier": "S",
+        "dcb_rarity": "legendary",
+        "note": "Volatile — explose ~15 min après extraction",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Cluster moyen",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Cluster faible",
+            "system": "Stanton",
+            "pct": 2
+          }
+        ]
+      },
+      {
+        "raw": "stileron_ore",
+        "refined": "stileron",
+        "tier": "S",
+        "dcb_rarity": "legendary",
+        "note": "Ore légendaire — ajouté en 4.x, locations à confirmer",
+        "locations": [
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 1
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 1
+          },
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 1
+          },
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 1
+          },
+          {
+            "place": "Espace profond",
+            "system": "Pyro",
+            "pct": 2
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 1
+          },
+          {
+            "place": "Akiro Cluster",
+            "system": "Pyro",
+            "pct": 2
+          }
+        ]
+      },
+      {
+        "raw": "savrilium_ore",
+        "refined": "savrilium",
+        "tier": "S",
+        "dcb_rarity": "legendary",
+        "note": "Ore légendaire — présent dans astéroïdes M-type, locations à confirmer",
+        "locations": [
+          {
+            "place": "Keeger's Belt",
+            "system": "Nyx",
+            "pct": 2
+          },
+          {
+            "place": "Glaciem Ring",
+            "system": "Nyx",
+            "pct": 2
+          }
+        ]
+      },
+      {
+        "raw": "riccite_ore",
+        "refined": "riccite",
+        "tier": "A",
+        "dcb_rarity": "epic",
+        "note": "Ore épique — ajouté en 4.x, locations à confirmer",
+        "locations": [
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 5
+          },
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 5
+          },
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 5
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 5
+          },
+          {
+            "place": "Espace profond",
+            "system": "Pyro",
+            "pct": 10
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 5
+          },
+          {
+            "place": "Akiro Cluster",
+            "system": "Pyro",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "raw": "lindinium_ore",
+        "refined": "lindinium",
+        "tier": "A",
+        "dcb_rarity": "epic",
+        "note": "Ore épique — ajouté en 4.x, locations à confirmer",
+        "locations": [
+          {
+            "place": "Keeger's Belt",
+            "system": "Nyx",
+            "pct": 10
+          },
+          {
+            "place": "Glaciem Ring",
+            "system": "Nyx",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "raw": "ouratite_raw",
+        "refined": "ouratite",
+        "tier": "A",
+        "dcb_rarity": "epic",
+        "note": "Ore épique — ajouté en 4.x, locations à confirmer",
+        "locations": [
+          {
+            "place": "Yela Belt",
+            "system": "Stanton",
+            "pct": 10
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 5
+          },
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 5
+          }
+        ]
+      },
+      {
+        "raw": "raw_bexalite",
+        "refined": "bexalite",
+        "tier": "B",
+        "dcb_rarity": "rare",
+        "note": "Rare, très valeureux",
+        "locations": [
+          {
+            "place": "Keeger's Belt",
+            "system": "Nyx",
+            "pct": 18
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 9
+          },
+          {
+            "place": "Lagrange E",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Glaciem Ring",
+            "system": "Nyx",
+            "pct": 18
+          },
+          {
+            "place": "Ceinture chaude 1",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 4
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 4
+          }
+        ]
+      },
+      {
+        "raw": "raw_taranite",
+        "refined": "taranite",
+        "tier": "B",
+        "dcb_rarity": "rare",
+        "note": "Haute valeur",
+        "locations": [
+          {
+            "place": "Ceinture froide 2",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 8
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 8
+          },
+          {
+            "place": "Lagrange F",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 8
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 8
+          }
+        ]
+      },
+      {
+        "raw": "gold_ore",
+        "refined": "gold",
+        "tier": "B",
+        "dcb_rarity": "rare",
+        "note": "Rare — astéroïdes gold-only et rares",
+        "locations": [
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 8
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 9
+          },
+          {
+            "place": "Lagrange B",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 8
+          },
+          {
+            "place": "Ceinture chaude 2",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 4
+          }
+        ]
+      },
+      {
+        "raw": "raw_beryl",
+        "refined": "beryl",
+        "tier": "B",
+        "dcb_rarity": "rare",
+        "note": "Valeur moyenne-haute",
+        "locations": [
+          {
+            "place": "Lagrange D",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 8
+          },
+          {
+            "place": "Lagrange (occupé)",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange G",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 18
+          }
+        ]
+      },
+      {
+        "raw": "borase_ore",
+        "refined": "borase",
+        "tier": "B",
+        "dcb_rarity": "rare",
+        "note": "Valeur moyenne-haute",
+        "locations": [
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 9
+          },
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 8
+          },
+          {
+            "place": "Lagrange A",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 9
+          },
+          {
+            "place": "Ceinture froide 1",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 4
+          }
+        ]
+      },
+      {
+        "raw": "raw_laranite",
+        "refined": "laranite",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Valeur intéressante",
+        "locations": [
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 14
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 13
+          },
+          {
+            "place": "Lagrange A",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 13
+          }
+        ]
+      },
+      {
+        "raw": "titanium_ore",
+        "refined": "titanium",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Valeur correcte — très demandé",
+        "locations": [
+          {
+            "place": "Lagrange E",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Yela Belt",
+            "system": "Stanton",
+            "pct": 28
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 13
+          },
+          {
+            "place": "Ceinture froide 1",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 14
+          },
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 7
+          }
+        ]
+      },
+      {
+        "raw": "tungsten_ore",
+        "refined": "tungsten",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Valeur correcte",
+        "locations": [
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 14
+          },
+          {
+            "place": "Lagrange F",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 14
+          },
+          {
+            "place": "Ceinture chaude 2",
+            "system": "Pyro",
+            "pct": 28
+          }
+        ]
+      },
+      {
+        "raw": "agricium_ore",
+        "refined": "agricium",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Valeur correcte",
+        "locations": [
+          {
+            "place": "Lagrange D",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 13
+          },
+          {
+            "place": "Ceinture chaude 1",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 13
+          },
+          {
+            "place": "Lagrange (occupé)",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Lagrange G",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 13
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 7
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 7
+          }
+        ]
+      },
+      {
+        "raw": "aslarite_raw",
+        "refined": "aslarite",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Ore uncommon — ajouté en 4.x, locations à confirmer",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 7
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 14
+          },
+          {
+            "place": "Ceinture froide 2",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Lagrange B",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 7
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 14
+          }
+        ]
+      },
+      {
+        "raw": "torite_ore",
+        "refined": "torite",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Ore uncommon — ajouté en 4.x, locations à confirmer",
+        "locations": [
+          {
+            "place": "Keeger's Belt",
+            "system": "Nyx",
+            "pct": 28
+          },
+          {
+            "place": "Lagrange C",
+            "system": "Stanton",
+            "pct": 28
+          },
+          {
+            "place": "Glaciem Ring",
+            "system": "Nyx",
+            "pct": 28
+          },
+          {
+            "place": "Espace profond",
+            "system": "Pyro",
+            "pct": 29
+          },
+          {
+            "place": "Akiro Cluster",
+            "system": "Pyro",
+            "pct": 29
+          }
+        ]
+      },
+      {
+        "raw": "raw_corundum",
+        "refined": "corundum",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Commun",
+        "locations": [
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 14
+          },
+          {
+            "place": "Lagrange C",
+            "system": "Stanton",
+            "pct": 24
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 10
+          },
+          {
+            "place": "Lagrange F",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange A",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Espace profond",
+            "system": "Pyro",
+            "pct": 15
+          }
+        ]
+      },
+      {
+        "raw": "raw_quartz",
+        "refined": "quartz",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Très commun",
+        "locations": [
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 16
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 16
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 12
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 12
+          },
+          {
+            "place": "Espace profond",
+            "system": "Pyro",
+            "pct": 15
+          }
+        ]
+      },
+      {
+        "raw": "raw_hephaestanite",
+        "refined": "hephaestanite",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Commun",
+        "locations": [
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 15
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 15
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 13
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 13
+          },
+          {
+            "place": "Lagrange C",
+            "system": "Stanton",
+            "pct": 24
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 10
+          },
+          {
+            "place": "Lagrange A",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange F",
+            "system": "Stanton",
+            "pct": 18
+          }
+        ]
+      },
+      {
+        "raw": "copper_ore",
+        "refined": "copper",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Commun",
+        "locations": [
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 19
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 19
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 16
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 16
+          },
+          {
+            "place": "Ceinture chaude 1",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Ceinture chaude 2",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 12
+          },
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 12
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 10
+          },
+          {
+            "place": "Yela Belt",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster moyen",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster faible",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Lagrange D",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange E",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange (occupé)",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange G",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange B",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Akiro Cluster",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "raw": "aluminum_ore",
+        "refined": "aluminum",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Très commun",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 14
+          },
+          {
+            "place": "Lagrange C",
+            "system": "Stanton",
+            "pct": 24
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 10
+          },
+          {
+            "place": "Cluster moyen",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster faible",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Lagrange A",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange F",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Espace profond",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "Keeger's Belt",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Glaciem Ring",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "raw": "iron_ore",
+        "refined": "iron",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Très commun, faible valeur — présent dans tous les types d'astéroïdes",
+        "locations": [
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 21
+          },
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 16
+          },
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 5
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 16
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 15
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 16
+          },
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 15
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 13
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 13
+          },
+          {
+            "place": "Ceinture chaude 1",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Ceinture chaude 2",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 13
+          },
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 12
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 12
+          },
+          {
+            "place": "Yela Belt",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster moyen",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster faible",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Lagrange D",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange E",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange (occupé)",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange G",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange B",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Akiro Cluster",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "Keeger's Belt",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Glaciem Ring",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "raw": "silicon_ore",
+        "refined": "silicon",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Très commun",
+        "locations": [
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 16
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 13
+          },
+          {
+            "place": "Ceinture froide 2",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Ceinture froide 1",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 12
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 12
+          },
+          {
+            "place": "Cluster moyen",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster faible",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Akiro Cluster",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "raw": "tin_ore",
+        "refined": "tin",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Commun",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 12
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 16
+          },
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 10
+          },
+          {
+            "place": "Espace profond",
+            "system": "Pyro",
+            "pct": 15
+          }
+        ]
+      },
+      {
+        "raw": "ice_raw",
+        "refined": "ice",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Très commun — ceintures d'astéroïdes",
+        "locations": [
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 19
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 19
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 15
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 15
+          },
+          {
+            "place": "Ceinture froide 2",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Ceinture froide 1",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 10
+          },
+          {
+            "place": "Yela Belt",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster moyen",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster faible",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Lagrange D",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange E",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange (occupé)",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange G",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange B",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Akiro Cluster",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "Keeger's Belt",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Glaciem Ring",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 10
+          }
+        ]
+      }
+    ],
+    "roc": [
+      {
+        "raw": "beradom_ore",
+        "refined": "beradom",
+        "tier": "B",
+        "dcb_rarity": "uncommon",
+        "note": "Dépôt de surface — ROC/ATLS uniquement, aussi minable FPS",
+        "locations": [
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 6
+          },
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 4
+          },
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "raw": "gold_ore",
+        "refined": "gold",
+        "tier": "B",
+        "dcb_rarity": "rare",
+        "note": "Surface planétaire",
+        "locations": [
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 8
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 9
+          },
+          {
+            "place": "Lagrange B",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 8
+          },
+          {
+            "place": "Ceinture chaude 2",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 4
+          }
+        ]
+      },
+      {
+        "raw": "agricium_ore",
+        "refined": "agricium",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Surface planétaire",
+        "locations": [
+          {
+            "place": "Lagrange D",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 13
+          },
+          {
+            "place": "Ceinture chaude 1",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 13
+          },
+          {
+            "place": "Lagrange (occupé)",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Lagrange G",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 13
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 7
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 7
+          }
+        ]
+      },
+      {
+        "raw": "titanium_ore",
+        "refined": "titanium",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Surface planétaire",
+        "locations": [
+          {
+            "place": "Lagrange E",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Yela Belt",
+            "system": "Stanton",
+            "pct": 28
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 13
+          },
+          {
+            "place": "Ceinture froide 1",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 14
+          },
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 7
+          }
+        ]
+      },
+      {
+        "raw": "tungsten_ore",
+        "refined": "tungsten",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Surface planétaire",
+        "locations": [
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 14
+          },
+          {
+            "place": "Lagrange F",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 14
+          },
+          {
+            "place": "Ceinture chaude 2",
+            "system": "Pyro",
+            "pct": 28
+          }
+        ]
+      },
+      {
+        "raw": "copper_ore",
+        "refined": "copper",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Surface planétaire",
+        "locations": [
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 19
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 19
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 16
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 16
+          },
+          {
+            "place": "Ceinture chaude 1",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Ceinture chaude 2",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 12
+          },
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 12
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 10
+          },
+          {
+            "place": "Yela Belt",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster moyen",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster faible",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Lagrange D",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange E",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange (occupé)",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange G",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange B",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Akiro Cluster",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "raw": "borase_ore",
+        "refined": "borase",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Surface planétaire",
+        "locations": [
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 9
+          },
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 8
+          },
+          {
+            "place": "Lagrange A",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 9
+          },
+          {
+            "place": "Ceinture froide 1",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 4
+          }
+        ]
+      },
+      {
+        "raw": "aluminum_ore",
+        "refined": "aluminum",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Surface planétaire",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 14
+          },
+          {
+            "place": "Lagrange C",
+            "system": "Stanton",
+            "pct": 24
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 10
+          },
+          {
+            "place": "Cluster moyen",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster faible",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Lagrange A",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange F",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Espace profond",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "Keeger's Belt",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Glaciem Ring",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "raw": "iron_ore",
+        "refined": "iron",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Surface planétaire — très commun",
+        "locations": [
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 21
+          },
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 16
+          },
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 5
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 16
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 15
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 16
+          },
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 15
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 13
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 13
+          },
+          {
+            "place": "Ceinture chaude 1",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Ceinture chaude 2",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 13
+          },
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 12
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 12
+          },
+          {
+            "place": "Yela Belt",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster moyen",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Cluster faible",
+            "system": "Stanton",
+            "pct": 20
+          },
+          {
+            "place": "Lagrange D",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange E",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange (occupé)",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange G",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Lagrange B",
+            "system": "Stanton",
+            "pct": 18
+          },
+          {
+            "place": "Akiro Cluster",
+            "system": "Pyro",
+            "pct": 15
+          },
+          {
+            "place": "Keeger's Belt",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Glaciem Ring",
+            "system": "Nyx",
+            "pct": 14
+          },
+          {
+            "place": "Aaron Halo",
+            "system": "Stanton",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "raw": "carinite_raw",
+        "refined": "carinite",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Surface + grottes — ROC/ATLS et FPS",
+        "locations": [
+          {
+            "place": "Aberdeen",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Ita",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Ignis",
+            "pct": 0,
+            "system": "Pyro"
+          }
+        ]
+      },
+      {
+        "raw": "feynmaline_raw",
+        "refined": "feynmaline",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Dépôt de surface felsique — ROC/ATLS, aussi FPS",
+        "locations": [
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 6
+          },
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 4
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 4
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 2
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 1
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 0
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 0
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 0
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 0
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "raw": "glacosite_raw",
+        "refined": "glacosite",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Dépôt glaciaire — ROC/ATLS, aussi FPS",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 6
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 5
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 5
+          },
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 5
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 4
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 4
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 4
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 1
+          }
+        ]
+      }
+    ],
+    "fps": [
+      {
+        "raw": "diamond_raw",
+        "refined": "diamond",
+        "tier": "A",
+        "dcb_rarity": "rare",
+        "note": "Grottes uniquement — multi-outil",
+        "locations": [
+          {
+            "place": "Wala (grottes)",
+            "pct": 22,
+            "system": "Stanton"
+          },
+          {
+            "place": "Cellin (grottes)",
+            "pct": 16,
+            "system": "Stanton"
+          },
+          {
+            "place": "Ita (grottes)",
+            "pct": 12,
+            "system": "Stanton"
+          },
+          {
+            "place": "Lyria (grottes)",
+            "pct": 10,
+            "system": "Stanton"
+          },
+          {
+            "place": "Vatra (grottes)",
+            "pct": 18,
+            "system": "Pyro"
+          }
+        ]
+      },
+      {
+        "raw": "hadanite",
+        "refined": "hadanite",
+        "tier": "B",
+        "dcb_rarity": "rare",
+        "note": "Multi-outil — grottes",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 3
+          }
+        ]
+      },
+      {
+        "raw": "jaclium_raw",
+        "refined": "jaclium",
+        "tier": "B",
+        "dcb_rarity": "rare",
+        "note": "Multi-outil — grottes",
+        "locations": [
+          {
+            "place": "Wala (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Aberdeen (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Bloom (grottes)",
+            "pct": 0,
+            "system": "Pyro"
+          }
+        ]
+      },
+      {
+        "raw": "janalite_raw",
+        "refined": "janalite",
+        "tier": "B",
+        "dcb_rarity": "rare",
+        "note": "Outil 1 main — grottes",
+        "locations": [
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 1
+          },
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 1
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "raw": "aphorite",
+        "refined": "aphorite",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Multi-outil — grottes",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 28
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 30
+          },
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 29
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 29
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 29
+          },
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 27
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 28
+          },
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 28
+          },
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 29
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 28
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 28
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 28
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 28
+          }
+        ]
+      },
+      {
+        "raw": "carinite_raw",
+        "refined": "carinite",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Multi-outil — grottes et surface",
+        "locations": [
+          {
+            "place": "Aberdeen (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Ita (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Ignis (grottes)",
+            "pct": 0,
+            "system": "Pyro"
+          }
+        ]
+      },
+      {
+        "raw": "saldynium_ore",
+        "refined": "saldynium",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Outil 1 main — grottes",
+        "locations": [
+          {
+            "place": "Euterpe (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Clio (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Monox (grottes)",
+            "pct": 0,
+            "system": "Pyro"
+          }
+        ]
+      },
+      {
+        "raw": "sadaryx_raw",
+        "refined": "sadaryx",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Outil 1 main — grottes",
+        "locations": [
+          {
+            "place": "Arial (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Magda (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Terminus (grottes)",
+            "pct": 0,
+            "system": "Pyro"
+          }
+        ]
+      },
+      {
+        "raw": "feynmaline_raw",
+        "refined": "feynmaline",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Multi-outil — aussi ROC/ATLS surface",
+        "locations": [
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 6
+          },
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 4
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 4
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 2
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 1
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 0
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 0
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 0
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 0
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "raw": "glacosite_raw",
+        "refined": "glacosite",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Multi-outil — aussi ROC/ATLS surface glaciaire",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 6
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 5
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 5
+          },
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 5
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 4
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 4
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 4
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "raw": "beradom_raw",
+        "refined": "beradom",
+        "tier": "C",
+        "dcb_rarity": "uncommon",
+        "note": "Multi-outil — aussi ROC/ATLS surface",
+        "locations": [
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 6
+          },
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 4
+          },
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 3
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 3
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 2
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 1
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "raw": "dolivine",
+        "refined": "dolivine",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Multi-outil — grottes",
+        "locations": [
+          {
+            "place": "ArcCorp",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Calliope",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Pyro V-e",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Pyro III",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Arial",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Clio",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Aberdeen",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Euterpe",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "MicroTech",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Pyro VI",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Pyro IV",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Pyro I",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Pyro V-f",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Pyro V-b",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Cellin",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Pyro II",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Wala",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Pyro V-c",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Pyro V-a",
+            "system": "Pyro",
+            "pct": 18
+          },
+          {
+            "place": "Lyria",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Daymar",
+            "system": "Stanton",
+            "pct": 17
+          },
+          {
+            "place": "Pyro V-d",
+            "system": "Pyro",
+            "pct": 17
+          },
+          {
+            "place": "Yela",
+            "system": "Stanton",
+            "pct": 17
+          }
+        ]
+      },
+      {
+        "raw": "flowstone_raw",
+        "refined": "flowstone",
+        "tier": "D",
+        "dcb_rarity": "common",
+        "note": "Multi-outil — formations de grottes communes",
+        "locations": [
+          {
+            "place": "Calliope (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Ita (grottes)",
+            "pct": 0,
+            "system": "Stanton"
+          },
+          {
+            "place": "Monox (grottes)",
+            "pct": 0,
+            "system": "Pyro"
+          }
+        ]
+      }
+    ]
+  }
+}
